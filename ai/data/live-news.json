@@ -1,33 +1,8 @@
 {
-  "generated_at": "2026-11-28T10:25:43.652525+00:00",
-  "source_count": 55,
-  "story_count": 54,
+  "generated_at": "2026-11-28T18:56:18.813887+00:00",
+  "source_count": 48,
+  "story_count": 48,
   "documents": [
-    {
-      "id": "2ca482b9f874ef4ad5df149c",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "text": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 06:52:05 GMT",
-      "source_count": 2,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 06:52:05 GMT"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 01:55:03 +0000"
-        }
-      ],
-      "cross_checked": true,
-      "conflict": false
-    },
     {
       "id": "829519ae51a8915a285d4a2b",
       "title": "Download now",
@@ -67,19 +42,19 @@
       "conflict": false
     },
     {
-      "id": "c5abc518dc8370bd857c7c67",
-      "title": "Alaskan flying team airdrops Thanksgiving turkeys to remote communities",
-      "text": "For the last few years, the \"turkey bombers\" have taken to the skies for the benefit of residents in off-grid communities.",
-      "url": "https://www.bbc.co.uk/news/videos/cvze7yk7dy5lo?at_medium=RSS&at_campaign=rss",
+      "id": "d4dc9804ef9aeafc1c7404b2",
+      "title": "Why I don't always tell potential employers I'm dyslexic",
+      "text": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Thu, 26 Nov 2026 09:22:34 GMT",
+      "published_at": "Tue, 24 Nov 2026 00:00:47 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Alaskan flying team airdrops Thanksgiving turkeys to remote communities",
-          "url": "https://www.bbc.co.uk/news/videos/cvze7yk7dy5lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 26 Nov 2026 09:22:34 GMT"
+          "title": "Why I don't always tell potential employers I'm dyslexic",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
+          "published_at": "Tue, 24 Nov 2026 00:00:47 GMT"
         }
       ],
       "cross_checked": false,
@@ -105,570 +80,703 @@
       "conflict": false
     },
     {
+      "id": "78c54df03ca61af11fce891a",
+      "title": "All Blacks take revenge on untidy England in Twickenham rain",
+      "text": "New Zealand take revenge on England for last weekend's defeat with a comfortable victory at a wet Allianz Stadium.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dv76yvgn5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 18:36:33 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "All Blacks take revenge on untidy England in Twickenham rain",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dv76yvgn5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 18:36:33 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7da2bef5ce71c0c2ef6d50fc",
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "text": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 18:27:22 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+          "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 18:27:22 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8c6c206da28d3e8eafeafee9",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "text": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 18:06:10 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 18:06:10 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "0ce22c8214cf675127cc44d5",
+      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+      "text": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 18:02:35 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 18:02:35 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7642d2da0cab337b31a980c3",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "text": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 18:01:05 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 18:01:05 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d7060e2d73866e0f0aacb403",
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "text": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 17:29:28 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Dozens reported killed in series of Myanmar air attacks",
+          "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 17:29:28 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "19de9549fd4b05980d6e84d3",
+      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+      "text": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+      "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 17:07:44 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 17:07:44 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "de72e312a6c364fca4f2ad0f",
+      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+      "text": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
+      "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 17:05:47 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 17:05:47 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ab5e733c12ce348d7cc31192",
+      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+      "text": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+      "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 17:00:58 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 17:00:58 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "44f5f00cfa4c139fab33f2fa",
+      "title": "Man arrested on suspicion of murdering girl, 16",
+      "text": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 16:58:09 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Man arrested on suspicion of murdering girl, 16",
+          "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 16:58:09 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f4acbbbda738b3bd5f84c166",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "text": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 16:53:20 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 16:53:20 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "328045be054eb5336c4c35ea",
+      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+      "text": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 16:43:01 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+          "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 16:43:01 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "776f6dea0328e2d7c613807b",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "text": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 16:18:58 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+          "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 16:18:58 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "73491f0df1483602c1a14ce4",
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "text": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 16:18:15 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+          "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 16:18:15 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1b048277ea5c615debd12374",
+      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "text": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 15:59:08 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 15:59:08 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "5c7fc2445ad5274ad9336cb2",
+      "title": "Mo Salah’s red bus blunder leaves players amused",
+      "text": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 15:47:31 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Mo Salah’s red bus blunder leaves players amused",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 15:47:31 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "0d9c6147357ad0b8b3487e7a",
+      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
+      "text": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford.",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 15:46:34 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
+          "url": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 15:46:34 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "42507e7be15044207ff45a78",
+      "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
+      "text": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
+      "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 15:37:38 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 15:37:38 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "9043958d03c7254f49ca4470",
+      "title": "US environmental agency says no rise in contamination after Iowa detonation",
+      "text": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 15:22:35 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US environmental agency says no rise in contamination after Iowa detonation",
+          "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 15:22:35 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1ed95635f72b022713d4f809",
+      "title": "Violence erupts at anti-government protests in Albania",
+      "text": "Violence erupts at anti-government protests in Albania",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 14:57:51 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Violence erupts at anti-government protests in Albania",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 14:57:51 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d21b1cf6659b7a496bb6780a",
+      "title": "Albania police, protesters clash as thousands rally against the government",
+      "text": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 14:50:01 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Albania police, protesters clash as thousands rally against the government",
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 14:50:01 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "5bc6f1624fe71fa726b7fe2f",
+      "title": "Channel 4 executive defends Huw Edwards documentary",
+      "text": "The broadcaster defends its decision to interview the disgraced ex-BBC newsreader in an upcoming documentary.",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 28 Nov 2026 14:42:33 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Channel 4 executive defends Huw Edwards documentary",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 14:42:33 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "148058d0402e39d7ed24ecdd",
+      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+      "text": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 13:42:53 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 13:42:53 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
       "id": "99657a87a6cb0bd5c4fd759c",
       "title": "Actor and comedian PJ Gallagher dies aged 51",
       "text": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
       "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 10:17:01 GMT",
+      "published_at": "Sat, 28 Nov 2026 13:34:39 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
           "title": "Actor and comedian PJ Gallagher dies aged 51",
           "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 10:17:01 GMT"
+          "published_at": "Sat, 28 Nov 2026 13:34:39 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "7479e0f80cfc2f0eb8fd8b5f",
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-      "text": "A spokesman for Afhganistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "id": "b1945c0ae5ffdca3a1109ca2",
+      "title": "Putin unveils new nuclear submarine",
+      "text": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 13:32:51 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Putin unveils new nuclear submarine",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 13:32:51 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1cdb20932f38d0e8149adee8",
+      "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+      "text": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 13:24:24 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 13:24:24 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d2e9676337520bb4b0f4e4b2",
+      "title": "Girl honoured for shielding sister in Southport attack",
+      "text": "Police say her actions almost certainly saved her sister's life.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgkl76167qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 10:14:37 GMT",
+      "published_at": "Sat, 28 Nov 2026 13:21:47 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 10:14:37 GMT"
+          "title": "Girl honoured for shielding sister in Southport attack",
+          "url": "https://www.bbc.co.uk/news/articles/cjkgkl76167qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 13:21:47 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "9a0e43a17c2804bbbe43b984",
-      "title": "Gaza’s chess players survive a genocide and rebuild a community",
-      "text": "Gaza's chess players are returning to the sport after three years of genocide.",
-      "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
+      "id": "36cbfb552141d3ba1271265d",
+      "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+      "text": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
       "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 09:41:45 +0000",
+      "published_at": "Sat, 28 Nov 2026 13:12:56 +0000",
       "source_count": 1,
       "sources": [
         {
           "source": "Al Jazeera",
-          "title": "Gaza’s chess players survive a genocide and rebuild a community",
-          "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 09:41:45 +0000"
+          "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+          "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 13:12:56 +0000"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "a141bd649761ce81054ccb1c",
-      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-      "text": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
+      "id": "e8fd624eb0388d1ab3dfae50",
+      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+      "text": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
       "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 09:35:15 +0000",
+      "published_at": "Sat, 28 Nov 2026 12:56:53 +0000",
       "source_count": 1,
       "sources": [
         {
           "source": "Al Jazeera",
-          "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-          "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 09:35:15 +0000"
+          "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+          "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 12:56:53 +0000"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "c254ecde2f060de88d50fc33",
-      "title": "'I was trying to be someone I wasn't' – Steward on All Blacks shot",
-      "text": "Freddie Steward says he has previously been distracted by comparisons with different sorts of players on previous England starts.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c67420k9jyxgo?at_medium=RSS&at_campaign=rss",
+      "id": "8561db125bf311ff24a4eea0",
+      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+      "text": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 12:36:19 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 12:36:19 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d9e230d052ddb285271e45c2",
+      "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
+      "text": "Tarantulas, scorpions and more found in luggage at Peru airport",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 12:21:52 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 12:21:52 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7bbdd8e63937fa27f3064570",
+      "title": "Manchester United 0-4 Brentford: Premier League – as it happened",
+      "text": "Updates with reaction and interview coverage from our live text commentary stream of Mauricio Pochettino's home debut.",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 12:06:46 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Manchester United 0-4 Brentford: Premier League – as it happened",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 12:06:46 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "54ca270d39260b3480a82fe5",
+      "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
+      "text": "India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps' first innings 356.",
+      "url": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 11:54:40 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 11:54:40 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ac6bfe38e6751a9a0d3b07a1",
+      "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+      "text": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 11:30:07 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 11:30:07 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "5a3d336445a3a70a111511fd",
+      "title": "Israel unity government talks stall: What happens now?",
+      "text": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 11:29:21 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Israel unity government talks stall: What happens now?",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 11:29:21 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8d9f877067e9a2b1ad47f536",
+      "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+      "text": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
+      "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 28 Nov 2026 11:27:34 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+          "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
+          "published_at": "Sat, 28 Nov 2026 11:27:34 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f3d70f2740f257b6e4805bbf",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "text": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 09:11:50 GMT",
+      "published_at": "Sat, 28 Nov 2026 10:34:58 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "'I was trying to be someone I wasn't' – Steward on All Blacks shot",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c67420k9jyxgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 09:11:50 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6811ba22810e73a48586a319",
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "text": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 09:10:32 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Pensions and benefits services still down after 'cyber incident'",
-          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 09:10:32 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "23021179b37f3dd6f6ea5e21",
-      "title": "Spain faces political shift as far right gains ground",
-      "text": "Spain faces political shift as far right gains ground",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 08:54:02 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Spain faces political shift as far right gains ground",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 08:54:02 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6d6188d98029da5f6ae65659",
-      "title": "What can we learn from successful peace deals? | Episode 2",
-      "text": "Top conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars.",
-      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 08:30:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "What can we learn from successful peace deals? | Episode 2",
-          "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 08:30:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f17c3816abd7bf52cf02ab20",
-      "title": "Set time aside for children to read for pleasure, schools to be told",
-      "text": "The government says its new cirriculum hopes to reverse declining literacy rates and combat \"mindless scrolling\".",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 08:27:17 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Set time aside for children to read for pleasure, schools to be told",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 08:27:17 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "9e01c8e91f6c1b04bf32008d",
-      "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-      "text": "In litter-strewn Khartoum, disease and rubble threaten health.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 08:24:03 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-          "url": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 08:24:03 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6dffe336eec04f659ff145df",
-      "title": "Ranking the Premier League's ultimate free-kick specialists",
-      "text": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 08:14:24 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Ranking the Premier League's ultimate free-kick specialists",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 08:14:24 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e621cfe449e7f78f0ffed045",
-      "title": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
-      "text": "Albanese leaves the Costa Rican airport where she has been held after the court orders her to be released from the premises.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 08:05:18 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
-          "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 08:05:18 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1e07d8a54d466de6fe13075f",
-      "title": "At least six students killed in blast beside school in Afghanistan’s Kunar",
-      "text": "Official says the figures were preliminary and the casualty numbers could change as more information becomes available.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 07:42:09 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "At least six students killed in blast beside school in Afghanistan’s Kunar",
-          "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 07:42:09 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "43587a9eefb341081d3751ab",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "text": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 07:31:14 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-          "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 07:31:14 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c6382ed1b497c702c985a9ad",
-      "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-      "text": "The trial targets the less common Bundibugyo strain behind the Ebola outbreak in neighbouring DRC.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 07:22:17 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 07:22:17 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "eea6ef13c0b520d306b83024",
-      "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’",
-      "text": "Israel is looking to data centres to boost its data processing, military strength and global clout.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 07:21:22 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’",
-          "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 07:21:22 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3da044045a0fcc0459930e12",
-      "title": "Trump’s tariffs have become America’s new normal",
-      "text": "Even a Democratic administration may struggle to reverse tariffs that help finance Trump's tax cuts.",
-      "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 06:57:19 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Trump’s tariffs have become America’s new normal",
-          "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 06:57:19 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d7d56b9228790462371c29a0",
-      "title": "'It doesn't come from me' - Eckert irked by Southampton jibes at Boro",
-      "text": "Southampton head coach Tonda Eckert stresses that taunts from the club aimed at Championship opponents Middlesbrough do not come from him.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0xrk2gwno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 06:54:09 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "'It doesn't come from me' - Eckert irked by Southampton jibes at Boro",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0xrk2gwno?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 06:54:09 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "b68057abd8aa660d4ea4a5d5",
-      "title": "UK set for break from harsh cold as temperatures climb into next week",
-      "text": "Met Office data shows that November so far has been colder than normal, but temperatures are set to rise as December approaches.",
-      "url": "https://www.bbc.co.uk/weather/articles/ckq5v8pgxx1qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 06:41:14 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "UK set for break from harsh cold as temperatures climb into next week",
-          "url": "https://www.bbc.co.uk/weather/articles/ckq5v8pgxx1qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 06:41:14 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "62f919b2ee85f773fc264a6d",
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "text": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 06:30:34 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "How a football team rebuilt after 19 players died in plane crash",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 06:30:34 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d37934fa92d03dc04545a543",
-      "title": "Elon Musk can afford a little MAGA amnesia",
-      "text": "His failed bet on the Republicans has done nothing to diminish the bipartisan appeal of his fortune.",
-      "url": "https://www.aljazeera.com/opinions/2026/11/28/elon-musk-can-afford-a-little-maga-amnesia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 06:25:24 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Elon Musk can afford a little MAGA amnesia",
-          "url": "https://www.aljazeera.com/opinions/2026/11/28/elon-musk-can-afford-a-little-maga-amnesia?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 06:25:24 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "925d2c21af2b0210de30806d",
-      "title": "Are these three brothers British skiing's next family dynasty?",
-      "text": "With their Olympian mum and ski instructor dad as their coaches, Freddy, Zak and Luca Carrick-Smith are tipped as British skiing's next big things.",
-      "url": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 06:17:50 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Are these three brothers British skiing's next family dynasty?",
-          "url": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 06:17:50 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e1bd9b91e5cab81c3d002a27",
-      "title": "Pharmacies get new powers to swap prescriptions during shortages",
-      "text": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 06:00:11 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Pharmacies get new powers to swap prescriptions during shortages",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 06:00:11 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ac743ad904d512b62bcecd11",
-      "title": "The Papers: 'Catherine on cancer fight' and 'Benefits and pensions chaos'",
-      "text": "The Princess of Wales opening up on her \"cancer battle\" and a cyber incident hitting the pensions department lead Saturday's papers.",
-      "url": "https://www.bbc.co.uk/news/articles/ck792l9q07xro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 05:21:07 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "The Papers: 'Catherine on cancer fight' and 'Benefits and pensions chaos'",
-          "url": "https://www.bbc.co.uk/news/articles/ck792l9q07xro?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 05:21:07 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "140d6b9c13fa6601d3fbf8f9",
-      "title": "Behind India’s IIT dream: Student suicides and gaps in support",
-      "text": "Rishikesh Kumar made it to IIT, but died months later in a suspected suicide, reviving questions about student support.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/behind-indias-iit-dream-student-suicides-and-gaps-in-support?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 04:59:50 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Behind India’s IIT dream: Student suicides and gaps in support",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/behind-indias-iit-dream-student-suicides-and-gaps-in-support?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 04:59:50 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "5aa4cf48ad722ce79ef19cb2",
-      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-      "text": "Heavy rains affect 2,000 families in Peru's Piura and 47,000 people in Ecuador, where 34 deaths have been reported.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 04:57:32 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-          "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 04:57:32 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d2ee5542bd9f043d5efb810d",
-      "title": "UN chief frontrunner urged to speak out over Albanese detention",
-      "text": "Albanese's detention poses a test for Costa Rica's candidate, Rebeca Grynspan, who has led the UN's recent straw poll.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 04:46:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "UN chief frontrunner urged to speak out over Albanese detention",
-          "url": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 04:46:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1e6aa32bfac2fdf4f8833fcc",
-      "title": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-      "text": "Analysts say that shifting tactics, names and geography challenge claims of win against Kashmir's separatist movement.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 04:30:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-          "url": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 04:30:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7575cbd3cb5287359a6d7f0f",
-      "title": "The split-second teamwork behind an F1 pit stop",
-      "text": "Al Jazeera’s Joanna Gasiorowska stepped into the pit lane to find out just how hard it is to be in a F1 pit crew.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/the-split-second-teamwork-behind-an-f1-pit-stop?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 04:01:24 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "The split-second teamwork behind an F1 pit stop",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/the-split-second-teamwork-behind-an-f1-pit-stop?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 04:01:24 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d7e4c6c06a68be3e3e067855",
-      "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-      "text": "MSF says premises 'clearly marked' with its logos, location communicated to and known by Israeli military.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 03:45:58 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 03:45:58 +0000"
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 28 Nov 2026 10:34:58 GMT"
         }
       ],
       "cross_checked": false,
@@ -688,82 +796,6 @@
           "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
           "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 28 Nov 2026 03:03:36 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "0ed5a40131b4e0999a166a25",
-      "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
-      "text": "Power is being slowly restored to hundreds of thousands of customers following a round of heavy wind, rain and snow.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 03:00:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
-          "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 03:00:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "30d1241d18e6b0e30082778a",
-      "title": "Bulgarians demand action by French after Marseille match violence",
-      "text": "Bulgarians protested at the French embassy after violence at a Europa League match hospitalised six Levski Sofia fans.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 02:30:27 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Bulgarians demand action by French after Marseille match violence",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 02:30:27 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6f9413673cedadc4a9dd583f",
-      "title": "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
-      "text": "The case of a missing activist raises fears for the safety of Tanzanian dissidents.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 02:08:11 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
-          "url": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 02:08:11 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1508967850cfc42d3032b579",
-      "title": "Taiwan votes in local elections to choose mayors, other leaders",
-      "text": "Key mayoral race in Taipei, a stronghold of the opposition Kuomintang, tests the governing Democratic Progressive Party.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 02:05:27 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Taiwan votes in local elections to choose mayors, other leaders",
-          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 02:05:27 +0000"
         }
       ],
       "cross_checked": false,
@@ -790,7 +822,7 @@
     },
     {
       "id": "e6d13ec973d729b544f2f950",
-      "title": "‘Everything under one roof you didn't even know you needed’: Is this the end for Poundland?",
+      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
       "text": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
       "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -799,7 +831,7 @@
       "sources": [
         {
           "source": "BBC",
-          "title": "‘Everything under one roof you didn't even know you needed’: Is this the end for Poundland?",
+          "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
           "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 28 Nov 2026 01:12:28 GMT"
         }
@@ -809,7 +841,7 @@
     },
     {
       "id": "a24c02ecb7ae6db9a0e5777e",
-      "title": "Who should get the flu vaccine this winter and why?",
+      "title": "Flu cases are rising - should you get a vaccine now?",
       "text": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
       "url": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -818,85 +850,9 @@
       "sources": [
         {
           "source": "BBC",
-          "title": "Who should get the flu vaccine this winter and why?",
+          "title": "Flu cases are rising - should you get a vaccine now?",
           "url": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 28 Nov 2026 01:03:11 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "9eae768b9532caebb240a9bc",
-      "title": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-      "text": "Anger and frustration erupt over record-high electricity rates, surging cost of living and deteriorating basic services.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 01:00:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-          "url": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 01:00:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "cafa590a37697eaa66d4ec86",
-      "title": "Francesca Albanese seeks apology from Costa Rica after entry ban",
-      "text": "UN Special Rapporteur Francesca Albanese accuses Costa Rican authorities of defamation after being denied entry.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 00:12:20 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Francesca Albanese seeks apology from Costa Rica after entry ban",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 00:12:20 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "776f6dea0328e2d7c613807b",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-      "text": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 28 Nov 2026 00:05:17 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-          "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 28 Nov 2026 00:05:17 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c0637495e5521872757267f1",
-      "title": "Iran war live: Iran’s army ready to respond to any attack ‘from anywhere’",
-      "text": "Deputy chief of Iran's armed forces says military in a state of absolute readiness to respond to any 'misstep by enemy'.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 28 Nov 2026 00:00:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran war live: Iran’s army ready to respond to any attack ‘from anywhere’",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
-          "published_at": "Sat, 28 Nov 2026 00:00:00 +0000"
         }
       ],
       "cross_checked": false,
@@ -922,101 +878,6 @@
       "conflict": false
     },
     {
-      "id": "47fd1de6c1536baa4dd78508",
-      "title": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-      "text": "Chelsea defender Wesley Fofana is booed by his own fans during the Premier League defeat at Nottingham Forest after a controversial interview.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 27 Nov 2026 21:31:54 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 27 Nov 2026 21:31:54 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "02f19453622f4c24ebcea753",
-      "title": "Charity founded in Captain Tom's name bids to be struck off",
-      "text": "The charity is now known as the 1189808 Foundation, having dropped the late fundraiser's name.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 27 Nov 2026 21:26:30 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Charity founded in Captain Tom's name bids to be struck off",
-          "url": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 27 Nov 2026 21:26:30 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a84f71235d1a87c82efe3e76",
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "text": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-      "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 27 Nov 2026 19:03:18 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "New satellite data shows how fast some African cities are sinking",
-          "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 27 Nov 2026 19:03:18 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "093f1b8b674bbf351c426ff5",
-      "title": "Decline of deities - the long game the All Blacks cannot afford to lose",
-      "text": "Statistically, this generation of All Blacks is the weakest in decades. How has a sporting shorthand for success slipped so far?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmkgkl7de60go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 27 Nov 2026 18:42:05 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Decline of deities - the long game the All Blacks cannot afford to lose",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmkgkl7de60go?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 27 Nov 2026 18:42:05 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "0692804f7d73218132bf196c",
-      "title": "Christian wins discrimination case over LGBT views",
-      "text": "The Court of Appeal found Felix Ngole, from Barnsley, was discriminated against by his Leeds-based potential employer.",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gnm4d573jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 27 Nov 2026 17:29:12 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Christian wins discrimination case over LGBT views",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gnm4d573jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 27 Nov 2026 17:29:12 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "10cf61601ac43f53d28167c0",
       "title": "Robotic exoskeleton helps boy, 7, take first steps",
       "text": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.",
@@ -1030,6 +891,25 @@
           "title": "Robotic exoskeleton helps boy, 7, take first steps",
           "url": "https://www.bbc.co.uk/news/articles/c6m2517m8804o?at_medium=RSS&at_campaign=rss",
           "published_at": "Fri, 27 Nov 2026 12:09:27 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "78e4510bf6fc91bfbde3d4ac",
+      "title": "Specialist 'quad squad' called in to deliver shocked couple's four babies",
+      "text": "A team of 30 clinicians helped deliver the quadruplets, following a one in 700,000 pregnancy.",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx10k6ln6lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 27 Nov 2026 11:59:05 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Specialist 'quad squad' called in to deliver shocked couple's four babies",
+          "url": "https://www.bbc.co.uk/news/articles/cjdx10k6ln6lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 27 Nov 2026 11:59:05 GMT"
         }
       ],
       "cross_checked": false,
