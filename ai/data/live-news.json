@@ -1,8 +1,64 @@
 {
-  "generated_at": "2026-12-05T17:57:50.557009+00:00",
-  "source_count": 50,
-  "story_count": 50,
+  "generated_at": "2026-12-06T00:01:54.215325+00:00",
+  "source_count": 52,
+  "story_count": 49,
   "documents": [
+    {
+      "id": "aa0c4a09631496f09a0fda1e",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "text": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 21:48:29 GMT"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 20:34:40 +0000"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:24:53 +0000"
+        }
+      ],
+      "cross_checked": true,
+      "conflict": false
+    },
+    {
+      "id": "3052000b8cae4d83911176c7",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 10:04:08 GMT",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 10:04:08 GMT"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 21:46:35 +0000"
+        }
+      ],
+      "cross_checked": true,
+      "conflict": false
+    },
     {
       "id": "829519ae51a8915a285d4a2b",
       "title": "Download now",
@@ -99,19 +155,494 @@
       "conflict": false
     },
     {
-      "id": "29736c0cc5db0efa560527f1",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "id": "f2648a8a94bcc08e56ddd4e3",
+      "title": "Trump to face world champion Wu in UK final",
+      "text": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 17:18:22 GMT",
+      "published_at": "Sat, 05 Dec 2026 23:43:37 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 17:18:22 GMT"
+          "title": "Trump to face world champion Wu in UK final",
+          "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 23:43:37 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7150e1e0444fcf0e51a21857",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+      "text": "Iran's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 23:34:18 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 23:34:18 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "48e074b2ed4502f3b18094fb",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "text": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 22:59:01 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 22:59:01 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "044a0095a0aa83ee805d3f5d",
+      "title": "Chaos, confusion and a game that nearly didn't happen",
+      "text": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 22:58:35 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Chaos, confusion and a game that nearly didn't happen",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 22:58:35 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "063f77068909021c178d722e",
+      "title": "How Google Maps is failing Palestinians",
+      "text": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 22:38:26 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "How Google Maps is failing Palestinians",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 22:38:26 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "aca215df2fe8f8c9e4b3ef37",
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "text": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 22:16:18 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 22:16:18 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "68e3f2fb724995ee5af42a4f",
+      "title": "King and Queen reveal 2026 Christmas card",
+      "text": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
+      "url": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 22:03:43 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "King and Queen reveal 2026 Christmas card",
+          "url": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 22:03:43 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "64a1f5bd44b206d898e6633e",
+      "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+      "text": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 21:44:31 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+          "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 21:44:31 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4f07c36453aec8cd5ce38b87",
+      "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+      "text": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 21:37:14 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 21:37:14 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a93278e14386f99608e745a7",
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "text": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 21:11:39 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran’s national identity in the face of the US-Israeli War",
+          "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 21:11:39 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "96345447d4b1c3cf99410da7",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "text": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 20:56:26 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 20:56:26 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "00a4d4b970ca78d8f4b52914",
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "text": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 20:52:02 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Man United fans block team bus, delaying Coventry match",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 20:52:02 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "2e96244ecf15393b53070dbc",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "text": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 20:46:13 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8bbf30dbdc772f49de046c29",
+      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "text": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 20:34:22 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 20:34:22 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d50e1e7d82bbbbffde371828",
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "text": "Hezbollah supporters block roads in protest over disarmament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 20:31:14 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Hezbollah supporters block roads in protest over disarmament",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 20:31:14 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "5cbd37b989b8f93f45a23677",
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "text": "Drive for state control of oil and arms rises tension with Tehran.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 20:06:41 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Is Iran’s influence weakening in Iraq?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 20:06:41 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "bfb2e0bca9784895bfc950d5",
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "text": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:56:43 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+          "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:56:43 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f98575b45fdc9aef3c3b942f",
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+      "text": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:42:57 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:42:57 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "293cea09dec69f91fae99a64",
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "text": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:40:40 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:40:40 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "002edc6b9958390bc1c035db",
+      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+      "text": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:35:28 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+          "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:35:28 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1f2dd8815c0c712374a84eab",
+      "title": "Doha Forum 2026: Can global trust be rebuilt?",
+      "text": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:34:10 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Doha Forum 2026: Can global trust be rebuilt?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:34:10 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8a8174873c4b72462cb312b7",
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "text": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 19:31:15 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Wiegman building England 2.0 as World Cup beckons",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 19:31:15 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ba6eab86cac6887ccd1ece5b",
+      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+      "text": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:17:39 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:17:39 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d30b091b6a6bcd9c11f27374",
+      "title": "Massive fire engulfs two warehouses in St Louis",
+      "text": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 19:06:12 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Massive fire engulfs two warehouses in St Louis",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+          "published_at": "Sat, 05 Dec 2026 19:06:12 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "2cb3827e3c58b3a334d0f7e0",
+      "title": "Two men die in Channel crossing after girl's death",
+      "text": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 18:59:11 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Two men die in Channel crossing after girl's death",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 18:59:11 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "aca18c82d4e596387d6adea9",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "text": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 05 Dec 2026 18:55:01 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 05 Dec 2026 18:55:01 GMT"
         }
       ],
       "cross_checked": false,
@@ -213,44 +744,6 @@
       "conflict": false
     },
     {
-      "id": "d2304ef39a93cab96e72ef65",
-      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
-      "text": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 16:39:43 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 16:39:43 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7ff7108271b4ec98da811ab2",
-      "title": "Man Utd game goes ahead after fan protest blocked team bus",
-      "text": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 16:38:39 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Man Utd game goes ahead after fan protest blocked team bus",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 16:38:39 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "8f12d7214ac4a1fef6a45f84",
       "title": "Rare white lion cubs delight visitors at Pakistan zoo",
       "text": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
@@ -264,196 +757,6 @@
           "title": "Rare white lion cubs delight visitors at Pakistan zoo",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
           "published_at": "Sat, 05 Dec 2026 16:35:31 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "96684ff85bb0f6f0bb502d67",
-      "title": "ICE officers shoot and critically injure Texas man",
-      "text": "ICE officers shoot and critically injure Texas man",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 16:22:01 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "ICE officers shoot and critically injure Texas man",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 16:22:01 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "42331309abd15b0303023bcd",
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "text": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 15:33:49 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 15:33:49 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "27d27282cdd80a69b25b7945",
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "text": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 15:20:01 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-          "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 15:20:01 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f855700d9358c7ae4b89e315",
-      "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-      "text": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off.",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 15:19:25 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-          "url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 15:19:25 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "623238e619f44fd2fd549d18",
-      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-      "text": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 15:01:59 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-          "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 15:01:59 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "b9b0cfd79ac500818ca7d0de",
-      "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-      "text": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 14:54:31 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-          "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 14:54:31 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3484b91324a253e7b9bb3174",
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "text": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
-      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 14:15:48 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 14:15:48 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4f3b88cd3864cfcbd2026d68",
-      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-      "text": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 14:15:20 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 14:15:20 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "51e925431c9e45c6ebaf6d27",
-      "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
-      "text": "Man United fans have long protested against the ownership of the Premier League club, but have now taken direct action.",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 14:00:29 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
-          "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 14:00:29 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "2cb3827e3c58b3a334d0f7e0",
-      "title": "Girl who died crossing Channel was 11 and Turkish",
-      "text": "The young girl is thought to have been travelling with her mother and sibling.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 13:37:00 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Girl who died crossing Channel was 11 and Turkish",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 13:37:00 GMT"
         }
       ],
       "cross_checked": false,
@@ -479,25 +782,6 @@
       "conflict": false
     },
     {
-      "id": "81a806230f3e730253f12856",
-      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-      "text": "Trump has issued a batch of more than 60 pardons, including posthumous ones for Billie Holiday and boxer Joe Louis.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 13:24:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 13:24:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "bcf32a5250a5a283f29b62fb",
       "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
       "text": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
@@ -517,272 +801,6 @@
       "conflict": false
     },
     {
-      "id": "a3d6d7401963f117f0beeb59",
-      "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
-      "text": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points.",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 12:57:04 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
-          "url": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 12:57:04 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ba9ef35f71b11b9c3e20bc99",
-      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-      "text": "Shortage of vaccines and medication worsens Influenza outbreak.",
-      "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 12:50:14 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-          "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 12:50:14 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3aa9a1eb3e91a2f496cb683c",
-      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-      "text": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 12:44:30 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 12:44:30 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1eb0a40ad1547f3c026fe6f0",
-      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-      "text": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 12:31:31 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 12:31:31 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "796a49dbbd7043446f0b4578",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 12:28:39 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 12:28:39 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a4054efe65b5cfda25da46d5",
-      "title": "‘The public needs to know which voting records are AI’",
-      "text": "‘The public needs to know which voting records are AI’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 12:06:30 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "‘The public needs to know which voting records are AI’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 12:06:30 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a537067b32aaeca8caf49406",
-      "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
-      "text": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 11:55:42 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 11:55:42 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d54ce874c3653586ada732df",
-      "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
-      "text": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season's first snowfall.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 11:54:55 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 11:54:55 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8b3b391cdecb6fd1ed890bc9",
-      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-      "text": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 11:29:30 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 11:29:30 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "85eb0feb213bab4fd8c1e977",
-      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-      "text": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 11:11:23 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-          "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 11:11:23 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1b74ec296743ec082239f974",
-      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-      "text": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
-      "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 05 Dec 2026 11:08:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-          "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-          "published_at": "Sat, 05 Dec 2026 11:08:45 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "bf7e44cba3785cad0ec756ea",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "text": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 10:59:40 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 10:59:40 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4148ddd94ea90e07e13591dd",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 10:04:08 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 10:04:08 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f0a7745034d912d2b9ce6553",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "text": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 08:54:40 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 08:54:40 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "e56521c6d678c4d49c5401c2",
       "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
       "text": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
@@ -796,25 +814,6 @@
           "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
           "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 05 Dec 2026 08:53:14 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d361e8fadad22647756e208b",
-      "title": "Meet the face behind a viral AI chatbot",
-      "text": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 05 Dec 2026 06:56:25 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Meet the face behind a viral AI chatbot",
-          "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 05 Dec 2026 06:56:25 GMT"
         }
       ],
       "cross_checked": false,
