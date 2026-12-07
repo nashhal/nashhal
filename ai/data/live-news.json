@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-06T23:20:41.866700+00:00",
-  "source_count": 56,
+  "generated_at": "2026-12-07T08:07:15.572734+00:00",
+  "source_count": 58,
   "story_count": 56,
   "documents": [
+    {
+      "id": "90d3bf50fdc99ead101649b4",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 01:32:32 GMT",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 01:32:32 GMT"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Context as Eisenkot says he has formed a new government in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 01:22:26 +0000"
+        }
+      ],
+      "cross_checked": true,
+      "conflict": false
+    },
     {
       "id": "829519ae51a8915a285d4a2b",
       "title": "Download now",
@@ -23,57 +48,57 @@
       "conflict": false
     },
     {
-      "id": "cf1fa5df0cefe4199c4f6ba4",
-      "title": "Qatar PM says Middle East security must come from within the region",
-      "text": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 22:19:56 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Qatar PM says Middle East security must come from within the region",
-          "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 22:19:56 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "9de50b7eba3d7ab482a2747c",
-      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-      "text": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 22:07:48 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 22:07:48 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f116028b3e06812e70b2caff",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "text": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "id": "935249fa160270a1c3659e95",
+      "title": "Voting open for World Sport Star of the Year - meet the contenders",
+      "text": "Six contenders have been shortlisted for the BBC's World Sport Star of the Year award, which will be presented on 13 December.",
+      "url": "https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 22:06:07 GMT",
+      "published_at": "Thu, 03 Dec 2026 06:30:14 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Who has made Troy's Premier League team of the week?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 22:06:07 GMT"
+          "title": "Voting open for World Sport Star of the Year - meet the contenders",
+          "url": "https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 03 Dec 2026 06:30:14 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ca2156ebd0ad68b99d949dc4",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "text": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 06 Dec 2026 23:27:20 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 06 Dec 2026 23:27:20 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "456d0199a2a8b670e3d1ff58",
+      "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+      "text": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 06 Dec 2026 22:51:59 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 06 Dec 2026 22:51:59 GMT"
         }
       ],
       "cross_checked": false,
@@ -118,95 +143,19 @@
       "conflict": false
     },
     {
-      "id": "7d7365e45321620df6c9afa2",
-      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "text": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 21:19:03 +0000",
+      "id": "2bb11b63dd9f3c4ca0f92772",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "text": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 06 Dec 2026 21:27:27 GMT",
       "source_count": 1,
       "sources": [
         {
-          "source": "Al Jazeera",
-          "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 21:19:03 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f0c5e02e89412bea3538a4c4",
-      "title": "Five children killed as landslide buries family home in Ecuador",
-      "text": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 21:17:08 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Five children killed as landslide buries family home in Ecuador",
-          "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 21:17:08 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8401e04b69c07c3848b347b0",
-      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-      "text": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 21:14:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 21:14:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "db8003052bbef37096486dda",
-      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "text": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 21:07:38 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 21:07:38 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3ac5ec1095663940169ea79f",
-      "title": "Eisenkot announces new government in Israel",
-      "text": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 21:05:56 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Eisenkot announces new government in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 21:05:56 +0000"
+          "source": "BBC",
+          "title": "Watch: Destruction as tornadoes hit southern US states",
+          "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 06 Dec 2026 21:27:27 GMT"
         }
       ],
       "cross_checked": false,
@@ -232,114 +181,19 @@
       "conflict": false
     },
     {
-      "id": "0c9ecad1172914b6a082a757",
-      "title": "How Myanmar was finally held accountable for genocide",
-      "text": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 20:25:29 +0000",
+      "id": "b839fd0e9c037fb2918d13c0",
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "text": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 06 Dec 2026 20:00:11 GMT",
       "source_count": 1,
       "sources": [
         {
-          "source": "Al Jazeera",
-          "title": "How Myanmar was finally held accountable for genocide",
-          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 20:25:29 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7a283cb6d81dcfe1eef647c9",
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "text": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 20:24:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 20:24:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "fb88e0c3e56c95190d476e25",
-      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-      "text": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 19:50:15 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 19:50:15 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "71a95c3ea43e7277e4b72d92",
-      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-      "text": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 19:37:35 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 19:37:35 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3afa08cc96f2bd94ae6516f1",
-      "title": "Schumer’s victory: The Establishment Strikes Back",
-      "text": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
-      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 19:30:25 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Schumer’s victory: The Establishment Strikes Back",
-          "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 19:30:25 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e771f084a49026e2f166a9b1",
-      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-      "text": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 19:28:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 19:28:45 +0000"
+          "source": "BBC",
+          "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 06 Dec 2026 20:00:11 GMT"
         }
       ],
       "cross_checked": false,
@@ -365,65 +219,8 @@
       "conflict": false
     },
     {
-      "id": "b082b3f28f6d871db783a270",
-      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-      "text": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 18:56:29 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 18:56:29 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a4810f2e19057d3b9196496b",
-      "title": "Gambian president wins third term in tight election",
-      "text": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 18:53:33 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Gambian president wins third term in tight election",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 18:53:33 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "bc160cc63ed3a67d771d1051",
-      "title": "Flash floods tear through villages in Indonesia’s Aceh",
-      "text": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 18:48:24 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Flash floods tear through villages in Indonesia’s Aceh",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 18:48:24 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "0cb2467172f7210423064a51",
-      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+      "title": "The powerful figures and detail behind Man City's financial deception - over 958 pages",
       "text": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -432,256 +229,9 @@
       "sources": [
         {
           "source": "BBC",
-          "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+          "title": "The powerful figures and detail behind Man City's financial deception - over 958 pages",
           "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
           "published_at": "Sun, 06 Dec 2026 18:46:09 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ca6d346bddf7f52cb052e07a",
-      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
-      "text": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
-      "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 18:38:57 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
-          "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 18:38:57 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "0371f825b4eb12b2c2955274",
-      "title": "Why are right-wing parties winning more votes in Europe?",
-      "text": "Vote share for right-wing parties is on the rise across the European Union.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 18:25:05 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Why are right-wing parties winning more votes in Europe?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 18:25:05 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d9d7ff00c41bd3a34bb31d49",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "text": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 18:02:44 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 18:02:44 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c633458fd0e45a2b10836ac5",
-      "title": "Iran grants women motorcycle licences, requires hijab",
-      "text": "Female officers and instructors to train and test women for new licenses.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 18:00:11 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran grants women motorcycle licences, requires hijab",
-          "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 18:00:11 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e62fb43ae96eaa5437b966c1",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "text": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 17:18:09 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 17:18:09 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "49da557deb91c6cbf541ba32",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "text": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 17:18:08 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 17:18:08 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8948fbf4d99db653eb57d709",
-      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-      "text": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 16:49:47 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 16:49:47 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8506ae9e444a904e1960c239",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "text": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 16:45:42 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 16:45:42 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d9e7646d830c6a251fcd98f7",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 16:45:33 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 16:45:33 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "b6943e545f3633f99a6a436a",
-      "title": "Commission says Manchester City officials misled inquiry into club finances",
-      "text": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
-      "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 16:43:23 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Commission says Manchester City officials misled inquiry into club finances",
-          "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 16:43:23 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d28c77539845404f4fd380dc",
-      "title": "Iran’s ski resort where you can hit the slopes before work",
-      "text": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 16:40:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran’s ski resort where you can hit the slopes before work",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 16:40:45 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "848b8286cfc694d5413d9d40",
-      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-      "text": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 16:35:09 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 16:35:09 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "73c989409770234bdb616303",
-      "title": "One killed, 28 wounded in Somalia clashes",
-      "text": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 16:31:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "One killed, 28 wounded in Somalia clashes",
-          "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 16:31:45 +0000"
         }
       ],
       "cross_checked": false,
@@ -701,120 +251,6 @@
           "title": "Trump defeats Wu to claim third UK title",
           "url": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
           "published_at": "Sun, 06 Dec 2026 16:27:23 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "75b3d0f6b70d174f62dd6af0",
-      "title": "Jerusalem Daily: Eisenkot poised to announce government",
-      "text": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 16:06:46 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Jerusalem Daily: Eisenkot poised to announce government",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 16:06:46 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "463b3c67646235b09c45e004",
-      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-      "text": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 15:49:09 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 15:49:09 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "40238924c752ff2bd7b9187b",
-      "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-      "text": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 06 Dec 2026 15:39:18 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-          "published_at": "Sun, 06 Dec 2026 15:39:18 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "68b14fd2d679f9f2d35209a4",
-      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "text": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 15:00:43 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 15:00:43 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "5a85df9b200eb19976654ce1",
-      "title": "Business secretary warns against laws to slow AI development",
-      "text": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 14:43:37 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Business secretary warns against laws to slow AI development",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 14:43:37 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "5ca97fd2359d7df06cf6bf4b",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "text": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 14:08:35 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 14:08:35 GMT"
         }
       ],
       "cross_checked": false,
@@ -859,171 +295,747 @@
       "conflict": false
     },
     {
-      "id": "05dfc9c5994350dfdc29acdf",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "text": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "id": "e734eea94b9ac7f59a0afe07",
+      "title": "'You do you' - three ways to stop overspending in December",
+      "text": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 13:04:25 GMT",
+      "published_at": "Mon, 07 Dec 2026 07:51:33 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "One year on from Bondi Beach shooting, Australia remembers",
-          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 13:04:25 GMT"
+          "title": "'You do you' - three ways to stop overspending in December",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 07:51:33 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "e1191c6b55f81d81a5430922",
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "text": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 12:58:27 GMT",
+      "id": "2c374b0fc8b428346cff2398",
+      "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+      "text": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 07:47:59 +0000",
       "source_count": 1,
       "sources": [
         {
-          "source": "BBC",
-          "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 12:58:27 GMT"
+          "source": "Al Jazeera",
+          "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+          "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 07:47:59 +0000"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "a3442e871461726fdd00d96a",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "id": "a0a9a4d2aae2346fad188d3d",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "text": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "published_at": "Mon, 07 Dec 2026 07:41:57 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 12:17:02 GMT"
+          "title": "Zelensky warns UK that Russia 'hates you'",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 07:41:57 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "a18e9b2f9841394bcebb8c0e",
-      "title": "Two British men freed after 18 years in Dubai prison",
-      "text": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "id": "bfca73366898d1f7f361b4b2",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "text": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 11:04:08 GMT",
+      "published_at": "Mon, 07 Dec 2026 07:39:15 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Two British men freed after 18 years in Dubai prison",
-          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 11:04:08 GMT"
+          "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 07:39:15 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "854ff28b59ce9c279318f17b",
-      "title": "The games that made 2026 and the ones you might have missed",
-      "text": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "id": "6d531166428eb0cec562301f",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "text": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 10:17:43 GMT",
+      "published_at": "Mon, 07 Dec 2026 07:27:16 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "The games that made 2026 and the ones you might have missed",
-          "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 10:17:43 GMT"
+          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 07:27:16 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "6706288ddad515d334dce7fb",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "text": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 01:04:36 GMT",
+      "id": "be16d5e6a8663a21700ba424",
+      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+      "text": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 07:26:23 +0000",
       "source_count": 1,
       "sources": [
         {
-          "source": "BBC",
-          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 01:04:36 GMT"
+          "source": "Al Jazeera",
+          "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 07:26:23 +0000"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "ec33efdae55bcb9180dab898",
-      "title": "I let an AI agent organise my life and it became weirdly protective of me",
-      "text": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 00:28:18 GMT",
+      "id": "9efc034710f60d324845d7a3",
+      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+      "text": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 07:09:40 +0000",
       "source_count": 1,
       "sources": [
         {
-          "source": "BBC",
-          "title": "I let an AI agent organise my life and it became weirdly protective of me",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 00:28:18 GMT"
+          "source": "Al Jazeera",
+          "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 07:09:40 +0000"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "47401bf8a85b7a8b4368f031",
-      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
-      "text": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
-      "url": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
+      "id": "e3e4eb3afa6cfb7d77d5367e",
+      "title": "Hospital bosses given one month to draw up plans to end corridor care",
+      "text": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+      "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 00:19:34 GMT",
+      "published_at": "Mon, 07 Dec 2026 07:08:15 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
-          "url": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 00:19:34 GMT"
+          "title": "Hospital bosses given one month to draw up plans to end corridor care",
+          "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 07:08:15 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "cae4ba340bfe6a663d3611b1",
-      "title": "Slopaganda, human and mogging - what we can read into the words of the year",
-      "text": "Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
+      "id": "6d2fbed33bf02ca60df97632",
+      "title": "Nipah virus alert issued in southern India amid new infections",
+      "text": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 07:06:04 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Nipah virus alert issued in southern India amid new infections",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 07:06:04 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "119757933ae166f13549f131",
+      "title": "The Democrats have a chance to rebuild US higher education",
+      "text": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 06:38:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "The Democrats have a chance to rebuild US higher education",
+          "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 06:38:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "b1836febc2e4111e4d0247e0",
+      "title": "A force cannot peacekeep in Gaza without a peace to keep",
+      "text": "As UNIFIL’s experience shows, an international force cannot manufacture peace where there isn't any.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 06:36:03 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "A force cannot peacekeep in Gaza without a peace to keep",
+          "url": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 06:36:03 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1b2db715b2d6c1a7b38bd6bc",
+      "title": "Stonehenge to hold weddings from 2027 - for £13k",
+      "text": "English Heritage will open bookings for weddings at Stonehenge from January.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 06 Dec 2026 00:01:16 GMT",
+      "published_at": "Mon, 07 Dec 2026 06:22:08 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Slopaganda, human and mogging - what we can read into the words of the year",
-          "url": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 06 Dec 2026 00:01:16 GMT"
+          "title": "Stonehenge to hold weddings from 2027 - for £13k",
+          "url": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 06:22:08 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4faf0692cc11f16aaea1af64",
+      "title": "Malaysia sends migrants back to war-torn Myanmar",
+      "text": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 06:18:48 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Malaysia sends migrants back to war-torn Myanmar",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 06:18:48 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a27f8b5ce60721e203f04a09",
+      "title": "US admits F-16 shot down by ‘friendly fire’",
+      "text": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 06:14:58 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US admits F-16 shot down by ‘friendly fire’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 06:14:58 +0000"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US admits F-16 shot down by ‘friendly fire’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 03:38:10 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "0cf7894bd3591c6c4478c079",
+      "title": "Peter Murrell: Who will get the motorhome?",
+      "text": "Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.",
+      "url": "https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 06:13:35 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Peter Murrell: Who will get the motorhome?",
+          "url": "https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 06:13:35 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a83f166de25017b0b3220977",
+      "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+      "text": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 06:03:35 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 06:03:35 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6563f61941fa8f8fc08b4c27",
+      "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
+      "text": "Atletico Madrid lost an 11-goal thriller to Real Betis at home on the night their rivals dropped points at Bilbao.",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 06:00:01 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
+          "url": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 06:00:01 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "322c6dd484f4825da8f23cfb",
+      "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
+      "text": "The release of a new Premier League 958-page report on Manchester City's cheating scandal has dominated several headlines.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 05:24:31 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 05:24:31 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "de67c0f01ddbf1a1cf78e390",
+      "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
+      "text": "The move comes only weeks after the UN's top court found Myanmar guilty of genocide.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 05:15:53 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
+          "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 05:15:53 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a33669752ca157f08ca0447e",
+      "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
+      "text": "German-Iranian man, 22, is accused of committing 204 criminal offences online, including one murder.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 05:04:59 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
+          "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 05:04:59 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a5a74b75c91aede1981972b4",
+      "title": "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
+      "text": "Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 04:59:57 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
+          "url": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 04:59:57 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6885f6a01ef4d4917f2ff8ab",
+      "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+      "text": "Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 04:47:15 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 04:47:15 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "423c82f667c90a750c737811",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "text": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 04:25:00 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 04:25:00 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4f1d4006690b40f5c5555ef7",
+      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+      "text": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 04:02:28 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 04:02:28 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1fe5a1ee1d4aaef2e7f458fa",
+      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "text": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 03:24:48 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 03:24:48 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e6d620816eeac1b20656ddc1",
+      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+      "text": "Malaysia's Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 03:15:58 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 03:15:58 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "05acec301ea5898f2827e635",
+      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "text": "Community leader says more bodies have been discovered in different locations following the attacks.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 03:04:49 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Death toll in central Nigeria village attacks rises to 98",
+          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 03:04:49 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8603e425c62f3661c9b85e0f",
+      "title": "American detained by Israel, US Embassy refused to help",
+      "text": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 02:42:51 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "American detained by Israel, US Embassy refused to help",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 02:42:51 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "566ffa60e1a502d83b8de31b",
+      "title": "Pakistan says huge car bomb used in mine attack, blames India",
+      "text": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 02:28:46 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Pakistan says huge car bomb used in mine attack, blames India",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 02:28:46 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f3f7217c8a032617102cdbdb",
+      "title": "Eisenkot wants to be different from Netanyahu",
+      "text": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 01:24:56 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Eisenkot wants to be different from Netanyahu",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 01:24:56 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "0848c223f1b11cbc2fec0351",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "text": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 01:20:04 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 01:20:04 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "78b1e45069e3920d9edb2822",
+      "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+      "text": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's rule.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 01:14:39 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 01:14:39 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "938430b8b3c05172ea3a46c2",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "text": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 00:45:21 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 00:45:21 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "add6f244ca9bcfff2e518ef0",
+      "title": "US military launches another boat strike in Caribbean Sea, killing two",
+      "text": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 00:40:11 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US military launches another boat strike in Caribbean Sea, killing two",
+          "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 00:40:11 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a677ba5900d56ab68f90352b",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "text": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 00:28:13 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "India wants to be a chip powerhouse. What's standing in its way?",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 00:28:13 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6836568b644dddc42b503a50",
+      "title": "Why reading to kids can boost their life chances",
+      "text": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 00:08:46 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Why reading to kids can boost their life chances",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 00:08:46 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e298c5fdaa780e1263327057",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "text": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 07 Dec 2026 00:05:38 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 07 Dec 2026 00:05:38 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ab4d8116cdfbc2c5213c72dd",
+      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+      "text": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 00:04:59 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+          "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 00:04:59 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ce9fc054cfaa89bbcc91e826",
+      "title": "Iran war live: FM Araghchi to visit Iraq for talks with senior officials",
+      "text": "Visit comes just days after a meeting between Araghchi and Iraq's FM in Qatar.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran war live: FM Araghchi to visit Iraq for talks with senior officials",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+          "published_at": "Mon, 07 Dec 2026 00:00:00 +0000"
         }
       ],
       "cross_checked": false,
