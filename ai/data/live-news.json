@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-17T21:11:59.589235+00:00",
-  "source_count": 61,
+  "generated_at": "2026-12-18T00:33:20.787811+00:00",
+  "source_count": 64,
   "story_count": 60,
   "documents": [
+    {
+      "id": "72413cfc8292250067aacd33",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 23:57:19 GMT",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 23:57:19 GMT"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 20:26:51 +0000"
+        }
+      ],
+      "cross_checked": true,
+      "conflict": false
+    },
     {
       "id": "c8f8404a7836e672a277aee1",
       "title": "Download now",
@@ -17,6 +42,234 @@
           "title": "Download now",
           "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
           "published_at": "Wed, 30 Apr 2025 14:04:28 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "22665e2cdfa929706600cb53",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "text": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 23:59:52 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "New climate fund approves first tranche of $84m for five countries",
+          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 23:59:52 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1948868cf74f57878936795b",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "text": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 23:28:08 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+          "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 23:28:08 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8b76c9ab02743720f7e0536c",
+      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "text": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 23:22:33 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 23:22:33 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c6b489d2134dc6b75f1b2e57",
+      "title": "Third seed Price knocked out of World Championship",
+      "text": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 23:16:12 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Third seed Price knocked out of World Championship",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 23:16:12 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7efad69dd98450ee87cb5306",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "text": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 23:14:55 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Vrancken's Hearts keep believing to secure landmark win",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 23:14:55 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "fafb8b482d1a387cfe0ae2e9",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "text": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 22:53:10 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 22:53:10 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "b7e6b29fcd0053f4be0ca7d1",
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "text": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 22:40:03 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 22:40:03 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "cba65d36768504ffe2ee0743",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "text": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 22:31:11 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 22:31:11 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f5898cfea07373b20b57fc29",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "text": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 22:30:26 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 22:30:26 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "2752c02950d987aeddd8e732",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "text": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 22:16:29 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump blasts Congress for overriding his Epstein files bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 22:16:29 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "61cf848765a6c1cc66e0dc1b",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "text": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 21:46:18 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 21:46:18 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4bc1e5435df23480a98bcc43",
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "text": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 21:18:33 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+          "published_at": "Thu, 17 Dec 2026 21:18:33 +0000"
         }
       ],
       "cross_checked": false,
@@ -80,25 +333,6 @@
       "conflict": false
     },
     {
-      "id": "ab7d001fe145e4086ff21dcc",
-      "title": "US population grows at lowest rate since records began, as more people leave than enter",
-      "text": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 20:30:46 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "US population grows at lowest rate since records began, as more people leave than enter",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 20:30:46 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "d66f3141d97e907b60c1a15c",
       "title": "Medics viewed tiger attack victim's body without permission, inquest told",
       "text": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
@@ -131,25 +365,6 @@
           "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
           "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
           "published_at": "Thu, 17 Dec 2026 20:27:04 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "366d58deb72b2568fee3c84e",
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "text": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 20:26:51 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 20:26:51 +0000"
         }
       ],
       "cross_checked": false,
@@ -327,25 +542,6 @@
       "conflict": false
     },
     {
-      "id": "8b76c9ab02743720f7e0536c",
-      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "text": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 19:29:17 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 19:29:17 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "df16cd869c1a26ef0810ea67",
       "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
       "text": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
@@ -359,6 +555,25 @@
           "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
           "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 17 Dec 2026 19:25:59 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6e7ea7e472f6048af275e094",
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "text": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 17 Dec 2026 19:24:16 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 17 Dec 2026 19:24:16 GMT"
         }
       ],
       "cross_checked": false,
@@ -498,44 +713,6 @@
       "conflict": false
     },
     {
-      "id": "ef1950fd9670f617d966d106",
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "text": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 18:09:44 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 18:09:44 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e6cb8e0b4c51ec66f0b7cdc4",
-      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "text": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 18:07:28 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-          "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 18:07:28 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "3008ed5ae529243124a14bcd",
       "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
       "text": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
@@ -568,25 +745,6 @@
           "title": "Watch: Why has TikTok been fined €1.9 billion?",
           "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 17 Dec 2026 17:40:54 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3d6fd04ec25bfc759e00b413",
-      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "text": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 17:37:09 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 17:37:09 +0000"
         }
       ],
       "cross_checked": false,
@@ -650,82 +808,6 @@
       "conflict": false
     },
     {
-      "id": "4369feca2b6fef16d4f10211",
-      "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-      "text": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 16:51:48 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 16:51:48 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "951b48aea859f165d7aa622c",
-      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-      "text": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 16:50:34 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-          "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 16:50:34 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4c6745f57f2c27c3456460e8",
-      "title": "Landslide in Peru’s Andean region kills at least 13",
-      "text": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 16:43:08 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Landslide in Peru’s Andean region kills at least 13",
-          "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 16:43:08 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e203074499c06bab96bd18b8",
-      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-      "text": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 16:42:17 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 16:42:17 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "469d93b3f8dc51d2a912da38",
       "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "text": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
@@ -746,8 +828,8 @@
     },
     {
       "id": "36aac7775c460ef0300bcfc2",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "text": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+      "text": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published_at": "Thu, 17 Dec 2026 16:29:22 GMT",
@@ -755,47 +837,9 @@
       "sources": [
         {
           "source": "BBC",
-          "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+          "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 17 Dec 2026 16:29:22 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4a43bc3f7571db7e58a20478",
-      "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-      "text": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 16:27:32 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 16:27:32 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1f059a5b868fb2cd99b90482",
-      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-      "text": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 16:16:57 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 16:16:57 +0000"
         }
       ],
       "cross_checked": false,
@@ -840,25 +884,6 @@
       "conflict": false
     },
     {
-      "id": "8c38b87f3b809ac33df68d2f",
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "text": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 17 Dec 2026 15:43:36 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-          "published_at": "Thu, 17 Dec 2026 15:43:36 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "4f21fcb6ccbf1a8d4dbce380",
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "text": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
@@ -872,25 +897,6 @@
           "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
           "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 17 Dec 2026 15:34:08 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1cad06ffbb5f98ccf11fa743",
-      "title": "Ex-England star Ince charged with assaulting police officer",
-      "text": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 15:31:35 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Ex-England star Ince charged with assaulting police officer",
-          "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 15:31:35 GMT"
         }
       ],
       "cross_checked": false,
@@ -916,25 +922,6 @@
       "conflict": false
     },
     {
-      "id": "05993df3559d2af4f3a580d1",
-      "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
-      "text": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
-      "url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 14:33:15 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 14:33:15 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "6dd647342048994b301b469f",
       "title": "What's in the prime minister's plan?",
       "text": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
@@ -948,25 +935,6 @@
           "title": "What's in the prime minister's plan?",
           "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 17 Dec 2026 14:24:29 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "220b463477aa4ea42ac54a22",
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "text": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 14:04:59 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 14:04:59 GMT"
         }
       ],
       "cross_checked": false,
@@ -1138,6 +1106,44 @@
           "title": "Flood Ready: Are We Prepared?",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&at_campaign=Flood_Ready_Are_We_Prepared_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035y8g&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_bbc_team=BBC&at_creation=News",
           "published_at": "Mon, 14 Dec 2026 23:10:33 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "afc916bf898253ade870f063",
+      "title": "A fairy-tale comedy about a troll, a ghost and a witch",
+      "text": "A fairy-tale comedy about triumphing over the worst baddies around.",
+      "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+      "source": "BBC",
+      "published_at": "Fri, 25 Dec 2026 15:36:00 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "A fairy-tale comedy about a troll, a ghost and a witch",
+          "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+          "published_at": "Fri, 25 Dec 2026 15:36:00 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1a93492f1be86d27c3a70a79",
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "text": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 00:21:30 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+          "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 00:21:30 +0000"
         }
       ],
       "cross_checked": false,
