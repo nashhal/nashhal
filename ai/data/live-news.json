@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-18T22:46:31.626438+00:00",
-  "source_count": 58,
+  "generated_at": "2026-12-19T02:08:28.086938+00:00",
+  "source_count": 59,
   "story_count": 58,
   "documents": [
+    {
+      "id": "37fe5d41a81a649e006cc895",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 18 Dec 2026 23:54:54 GMT",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 18 Dec 2026 23:54:54 GMT"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 21:38:49 +0000"
+        }
+      ],
+      "cross_checked": true,
+      "conflict": false
+    },
     {
       "id": "c8f8404a7836e672a277aee1",
       "title": "Download now",
@@ -17,25 +42,6 @@
           "title": "Download now",
           "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
           "published_at": "Wed, 30 Apr 2025 14:04:28 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e97b78e81b4f3166fcacbc55",
-      "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
-      "text": "How much attention did you pay to what happened in the world over the past seven days?",
-      "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 18:27:05 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
-          "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 18:27:05 GMT"
         }
       ],
       "cross_checked": false,
@@ -61,19 +67,418 @@
       "conflict": false
     },
     {
+      "id": "dad6eb1f93260a1e4660f118",
+      "title": "'Check on your mates' - the parents calling for change after their son died on a night out",
+      "text": "The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.",
+      "url": "https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 01:46:42 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'Check on your mates' - the parents calling for change after their son died on a night out",
+          "url": "https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 01:46:42 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1aa70ac92fbf31725f98b86b",
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "text": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 19 Dec 2026 01:34:42 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Belgian inmates stage prison break worthy of cinema",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+          "published_at": "Sat, 19 Dec 2026 01:34:42 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8796d8a0773fd4d3d0e9cf31",
+      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+      "text": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 01:28:59 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 01:28:59 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "157c8fc19b5a3ae3b130fba5",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "text": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 01:13:58 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 01:13:58 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e4ab37aa8350191b0428ba7c",
+      "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+      "text": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 01:09:04 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+          "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 01:09:04 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "67ad39339096594f3070071c",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "text": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 19 Dec 2026 01:08:07 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+          "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+          "published_at": "Sat, 19 Dec 2026 01:08:07 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7ad38ec61de58269ca08a011",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "text": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 19 Dec 2026 00:52:41 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+          "published_at": "Sat, 19 Dec 2026 00:52:41 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "131577917d6610e17fc9ea8c",
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "text": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 19 Dec 2026 00:43:17 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+          "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+          "published_at": "Sat, 19 Dec 2026 00:43:17 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ce4f5c93d251e836ddd1592b",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "text": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 00:33:50 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 00:33:50 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "409d691649910157086c740e",
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "text": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 00:27:37 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+          "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 00:27:37 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8d893415f2f8cb4e7df9d434",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "text": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 19 Dec 2026 00:22:17 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+          "published_at": "Sat, 19 Dec 2026 00:22:17 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "46caf4f167d91de22bfc7513",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "text": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 00:16:22 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 00:16:22 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "09703a909e1cb95501914bd6",
+      "title": "The best albums and songs of 2026",
+      "text": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
+      "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "The best albums and songs of 2026",
+          "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 19 Dec 2026 00:00:00 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1d26207424c05003194f9808",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "text": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 19 Dec 2026 00:00:00 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+          "published_at": "Sat, 19 Dec 2026 00:00:00 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8a21154f214319cdb24dcda2",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "text": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 23:55:31 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Canada’s commitment to international law stops at Palestine",
+          "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 23:55:31 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "997e478aa10e79ecdb8495e1",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "text": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 23:54:45 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+          "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 23:54:45 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "824b484a3f6eebb8c63238e5",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "text": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 23:24:58 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Drones hit three ships off Romania, leaving one captain missing",
+          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 23:24:58 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
       "id": "c5cfb9000cb257fcfe6b6297",
       "title": "Russell leads Bath to record away win at Newcastle",
       "text": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 22:27:36 GMT",
+      "published_at": "Fri, 18 Dec 2026 23:07:20 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
           "title": "Russell leads Bath to record away win at Newcastle",
           "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 22:27:36 GMT"
+          "published_at": "Fri, 18 Dec 2026 23:07:20 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c2124e05d806c046bde87c10",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "text": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 18 Dec 2026 23:01:59 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 18 Dec 2026 23:01:59 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4837de002588dff7e26be2e4",
+      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "text": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 22:59:22 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 22:59:22 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c19b63ba66e541d5f81b192d",
+      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+      "text": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 18 Dec 2026 22:46:45 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 18 Dec 2026 22:46:45 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d0216e34e07778ec4fc48437",
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "text": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 22:43:57 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+          "published_at": "Fri, 18 Dec 2026 22:43:57 +0000"
         }
       ],
       "cross_checked": false,
@@ -150,25 +555,6 @@
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "published_at": "Fri, 18 Dec 2026 21:45:15 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6ff6bbb4e32bd58d5db37016",
-      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-      "text": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 21:38:49 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 21:38:49 +0000"
         }
       ],
       "cross_checked": false,
@@ -517,63 +903,6 @@
       "conflict": false
     },
     {
-      "id": "e38a1770a3ca33997928f199",
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "text": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 18:46:43 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 18:46:43 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "92b0abe5dba6eedb9b0f6d70",
-      "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-      "text": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 18:45:27 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 18:45:27 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "57361e45cda38f33f8f20d31",
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "text": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 18:23:18 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-          "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 18:23:18 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "8b3a8a16c29ed3d52fcad16a",
       "title": "Afghan men jailed for train sex attack on girl, 14",
       "text": "Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.",
@@ -587,44 +916,6 @@
           "title": "Afghan men jailed for train sex attack on girl, 14",
           "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
           "published_at": "Fri, 18 Dec 2026 18:04:32 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "552e55b78cf668d7fdc4d61f",
-      "title": "US farm bill passes Senate, heads to Trump for signature",
-      "text": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 17:58:07 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "US farm bill passes Senate, heads to Trump for signature",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 17:58:07 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "59283b4c56680fc41cc56798",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "text": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 17:38:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 17:38:45 +0000"
         }
       ],
       "cross_checked": false,
@@ -650,44 +941,6 @@
       "conflict": false
     },
     {
-      "id": "d6649394891bf0a6dfbf613b",
-      "title": "Belgian forgery investigators seize thousands of artworks",
-      "text": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 17:04:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Belgian forgery investigators seize thousands of artworks",
-          "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 17:04:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "53758300a67328787e76b978",
-      "title": "Shootout in Glenville: Uncovered",
-      "text": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 17:00:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Shootout in Glenville: Uncovered",
-          "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 17:00:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "6f8e2b3f755c764dbc96b4a5",
       "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
       "text": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
@@ -707,44 +960,6 @@
       "conflict": false
     },
     {
-      "id": "1e2af6fbbb3897830d52a395",
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "text": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 16:35:11 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 16:35:11 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "0b275bd234be7de6925d1e40",
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "text": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 16:34:30 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 16:34:30 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "e53cf84bf1adf7cdec04c24e",
       "title": "How one AI tool is supercharging hacking",
       "text": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -758,82 +973,6 @@
           "title": "How one AI tool is supercharging hacking",
           "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "published_at": "Fri, 18 Dec 2026 16:25:48 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "41281fd0f73f29229a77727c",
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "text": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 16:17:39 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russian strike sets wooden Ukrainian church ablaze",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 16:17:39 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e8e1f0bf1cf9673d2ade98d3",
-      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-      "text": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 16:03:19 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 16:03:19 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "52ba0b0cf9137c23920a3c9c",
-      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-      "text": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-      "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 15:46:31 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-          "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 15:46:31 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3670ab133eb8caabd7dda02f",
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "text": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Fri, 18 Dec 2026 15:38:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Argentine lawmaker tears UK flag during Falklands debate",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-          "published_at": "Fri, 18 Dec 2026 15:38:16 +0000"
         }
       ],
       "cross_checked": false,
@@ -897,25 +1036,6 @@
       "conflict": false
     },
     {
-      "id": "234294418701ea6b53f22433",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "text": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 12:49:23 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
-          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 12:49:23 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "7c4206df239fe23fe70675c3",
       "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
       "text": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
@@ -954,44 +1074,6 @@
       "conflict": false
     },
     {
-      "id": "f25a8e18e1c96522ef719a76",
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "text": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 10:28:56 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 10:28:56 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "49fcc4a5035665cbdf22bf66",
-      "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-      "text": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 10:22:03 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 10:22:03 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "2bce7148b35e383992c797d8",
       "title": "The 999 calls police say they shouldn't be answering",
       "text": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
@@ -1005,82 +1087,6 @@
           "title": "The 999 calls police say they shouldn't be answering",
           "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
           "published_at": "Fri, 18 Dec 2026 05:58:59 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "10e7ff2737fac42d5a05ad59",
-      "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-      "text": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 02:38:57 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 02:38:57 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "2085cbf17af42fab3499c091",
-      "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
-      "text": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 00:42:47 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 00:42:47 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "48e66eda3dd5bcb7b36eae8a",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "text": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 00:34:48 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 00:34:48 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4d8bb0f52ba8242cf826d653",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "text": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 18 Dec 2026 00:01:55 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Why some cyclists run red lights - and what could stop them",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 18 Dec 2026 00:01:55 GMT"
         }
       ],
       "cross_checked": false,
