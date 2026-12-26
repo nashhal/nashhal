@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T16:23:19.333960+00:00",
-  "source_count": 52,
-  "story_count": 52,
+  "generated_at": "2026-12-26T20:52:41.065820+00:00",
+  "source_count": 51,
+  "story_count": 51,
   "documents": [
     {
       "id": "c8f8404a7836e672a277aee1",
@@ -99,19 +99,323 @@
       "conflict": false
     },
     {
-      "id": "959a731aa62335461252bd25",
-      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
-      "text": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
-      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "id": "a0c3d31fea72fdaaeff8912f",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "text": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 16:14:45 GMT",
+      "published_at": "Sat, 26 Dec 2026 20:45:16 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 20:45:16 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "959a731aa62335461252bd25",
+      "title": "Heavy rain and strong winds sweep in on Boxing Day",
+      "text": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
+      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 20:38:06 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Heavy rain and strong winds sweep in on Boxing Day",
           "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 16:14:45 GMT"
+          "published_at": "Sat, 26 Dec 2026 20:38:06 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "5283d7bc0ef3b082f706aea3",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "text": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 19:34:43 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 19:34:43 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "562d13f30ff147559c13e29e",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "text": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 19:31:34 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 19:31:34 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8c25958ea3fa972b3c24183a",
+      "title": "Can the US block China’s access to AI chips?",
+      "text": "Trump says he will sign a bill tightening export controls.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 19:04:00 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Can the US block China’s access to AI chips?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 19:04:00 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ca00577a794f4e3398455d56",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "text": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 19:03:59 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 19:03:59 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ecc68f4d5e7322d023da1892",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "text": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 18:44:12 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 18:44:12 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "71a67b355a98c127cda945c7",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "text": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 18:27:47 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 18:27:47 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "86c9b1da4e3dea58f58f3e79",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "text": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 17:54:47 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 17:54:47 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1f79bb96ea575710f8c0a2e5",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "text": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 17:24:30 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Peruvians fight on Christmas Day to settle disputes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 17:24:30 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a37ad356316c2b9c78fe81e5",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "text": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 17:05:04 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 17:05:04 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "72aaefc57479ada21ecca1ef",
+      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+      "text": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+      "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 16:57:16 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+          "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 16:57:16 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "84840bebecd1acdf15a7dc5f",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "text": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 16:55:29 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 16:55:29 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "41a07f670976962d3c5243a5",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 16:48:08 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 16:48:08 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "14c547bd1305feedc7ad5dc1",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "text": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 16:45:35 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+          "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 16:45:35 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "b419b8418961223ab1372703",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "text": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 26 Dec 2026 16:39:26 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+          "published_at": "Sat, 26 Dec 2026 16:39:26 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "38e8e2205fb0205e6f0309f0",
+      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+      "text": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 16:34:51 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+          "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 16:34:51 GMT"
         }
       ],
       "cross_checked": false,
@@ -232,25 +536,6 @@
       "conflict": false
     },
     {
-      "id": "fa9a80dae9c5fcbde55b15d7",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 15:19:58 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 15:19:58 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "7c0926dd443a62bcbbb695fc",
       "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
       "text": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
@@ -327,82 +612,6 @@
       "conflict": false
     },
     {
-      "id": "e781df2ed8c1aaefb998146e",
-      "title": "Two men die in Christmas Day house fire",
-      "text": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-      "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 14:16:51 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Two men die in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 14:16:51 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "fcab4ff3e34d837bf46232e9",
-      "title": "Watch: Thousands gather on beaches for festive swims",
-      "text": "More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.",
-      "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 14:02:08 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Watch: Thousands gather on beaches for festive swims",
-          "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 14:02:08 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "41a07f670976962d3c5243a5",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 13:50:26 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 13:50:26 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "fd50458b1af2b29ffe8d66b1",
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "text": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 13:45:48 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Boxing Day sales off to steady start, early data suggests",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 13:45:48 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "30be0d2a14e015f9fcc9443e",
       "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
       "text": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
@@ -461,7 +670,7 @@
     },
     {
       "id": "f4d744cfea8a2ffbd76b3984",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
       "text": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
       "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
       "source": "Al Jazeera",
@@ -470,7 +679,7 @@
       "sources": [
         {
           "source": "Al Jazeera",
-          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
           "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
           "published_at": "Sat, 26 Dec 2026 13:13:59 +0000"
         }
@@ -480,8 +689,8 @@
     },
     {
       "id": "1a50a51f4c0107d9313bfe04",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "text": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published_at": "Sat, 26 Dec 2026 13:05:14 GMT",
@@ -489,7 +698,7 @@
       "sources": [
         {
           "source": "BBC",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 26 Dec 2026 13:05:14 GMT"
         }
@@ -631,101 +840,6 @@
       "conflict": false
     },
     {
-      "id": "8c296d2957ab5f4daa539007",
-      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "text": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 10:25:09 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 10:25:09 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e24d42aefef6d185a1a658fe",
-      "title": "China says US must ‘stop threatening Cuba’",
-      "text": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 10:24:52 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "China says US must ‘stop threatening Cuba’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 10:24:52 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "af3ebdc7f40514c2fa3eb774",
-      "title": "How to make money from unwanted Christmas presents",
-      "text": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 09:50:53 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "How to make money from unwanted Christmas presents",
-          "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 09:50:53 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "45b36c3bf6d839fa489ed1b3",
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "text": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 09:48:32 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "What’s happening along the Sudan-Ethiopia border?",
-          "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 09:48:32 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "2337f0bf56c90aea9ca34054",
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "text": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 09:35:41 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 09:35:41 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "d9612f91bd31c7073a828a2d",
       "title": "Dad and son rescued from beach mud on Christmas Day",
       "text": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
@@ -739,63 +853,6 @@
           "title": "Dad and son rescued from beach mud on Christmas Day",
           "url": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 26 Dec 2026 09:29:57 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f6cb27f0f83d55a07a966ffa",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "text": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 09:08:28 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 09:08:28 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "47c7dc7988f1662996e57b26",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "text": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 08:46:41 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 08:46:41 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f69ada5f559728159f95e836",
-      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-      "text": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 07:55:15 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 07:55:15 +0000"
         }
       ],
       "cross_checked": false,
@@ -821,82 +878,6 @@
       "conflict": false
     },
     {
-      "id": "f0de42bf53274a2a60e23118",
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "text": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sat, 26 Dec 2026 07:30:35 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "At least 14 people killed in retirement home fire in southern Brazil",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-          "published_at": "Sat, 26 Dec 2026 07:30:35 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "28e6e1df4521213d3f45f3c9",
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
-      "text": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 06:07:10 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Unlicensed betting sponsors to be banned from Premier League",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 06:07:10 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "025872cca141290855033ee9",
-      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
-      "text": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 00:00:55 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "The ice swimmer who lost her tolerance to cold and then found it again",
-          "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 00:00:55 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "843e585e500fe9168f6fddf8",
-      "title": "Squeezable and stretchable - the year of the squishy",
-      "text": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 00:00:32 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Squeezable and stretchable - the year of the squishy",
-          "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 00:00:32 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "8bc8ce0c86d982d02c88e587",
       "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
       "text": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
@@ -910,6 +891,25 @@
           "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
           "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 26 Dec 2026 00:00:29 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "021a889627ab417b68247b77",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "text": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sat, 26 Dec 2026 00:00:17 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sat, 26 Dec 2026 00:00:17 GMT"
         }
       ],
       "cross_checked": false,
@@ -948,25 +948,6 @@
           "title": "Famous fans celebrate 50 years of Aardman's animation magic",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
           "published_at": "Mon, 21 Dec 2026 22:01:00 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "0fdfdd748c105bf039960e95",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "text": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Fri, 25 Dec 2026 17:42:42 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Harry Potter fans and critics give their verdicts on new TV show",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Fri, 25 Dec 2026 17:42:42 GMT"
         }
       ],
       "cross_checked": false,
