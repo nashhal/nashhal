@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-27T14:34:23.059633+00:00",
-  "source_count": 50,
-  "story_count": 50,
+  "generated_at": "2026-12-27T19:45:23.644983+00:00",
+  "source_count": 54,
+  "story_count": 53,
   "documents": [
+    {
+      "id": "70308d7e5b2805843c13ab9e",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 17:51:10 GMT",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 17:51:10 GMT"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 16:17:30 +0000"
+        }
+      ],
+      "cross_checked": true,
+      "conflict": false
+    },
     {
       "id": "c8f8404a7836e672a277aee1",
       "title": "Download now",
@@ -17,44 +42,6 @@
           "title": "Download now",
           "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
           "published_at": "Wed, 30 Apr 2025 14:04:28 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e9dacdab6acaacdd4a8dc332",
-      "title": "Blind horse beats sighted rivals to national title",
-      "text": "Milo, a 16-year-old horse, was crowned a dressage champion at the London International Horse Show.",
-      "url": "https://www.bbc.co.uk/news/articles/cjwyylpww463o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Wed, 23 Dec 2026 13:15:58 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Blind horse beats sighted rivals to national title",
-          "url": "https://www.bbc.co.uk/news/articles/cjwyylpww463o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Wed, 23 Dec 2026 13:15:58 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ab77836faf1ab2d4f90ec04a",
-      "title": "Was a Warwick man last in England executed for witchcraft?",
-      "text": "Research suggests Richard Wallton was hanged for witchcraft 40 years after the last woman.",
-      "url": "https://www.bbc.co.uk/news/articles/cmj44xpd44y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Tue, 22 Dec 2026 06:09:34 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Was a Warwick man last in England executed for witchcraft?",
-          "url": "https://www.bbc.co.uk/news/articles/cmj44xpd44y1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Tue, 22 Dec 2026 06:09:34 GMT"
         }
       ],
       "cross_checked": false,
@@ -80,19 +67,627 @@
       "conflict": false
     },
     {
-      "id": "1422d5a7ff15202faa6f3287",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "text": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "id": "46fa97f7b6164861f7443b98",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "text": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Thu, 17 Dec 2026 12:02:26 GMT",
+      "published_at": "Sun, 27 Dec 2026 19:30:25 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-          "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 17 Dec 2026 12:02:26 GMT"
+          "title": "Two police motorcyclists seriously injured in M40 crash",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 19:30:25 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "3f73da3aab01ebd2a4c3a2f8",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "text": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 19:30:03 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 19:30:03 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "609d3070a173bb82e0cf19e3",
+      "title": "Tributes to men killed in Christmas Day house fire",
+      "text": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+      "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 19:27:49 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Tributes to men killed in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 19:27:49 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "100d83b27df883002f98a8b5",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 19:16:26 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 19:16:26 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "9fe92311189ab962d853b669",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "text": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 19:07:14 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 19:07:14 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8ee0fe737dcb8e09b5e963ed",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "text": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 19:04:23 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 19:04:23 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "bd6ff1a6a6b87202269f3930",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "text": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 18:46:51 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 18:46:51 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ce73a104ec6bd9cf9dedef0a",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "text": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 18:24:04 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 18:24:04 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f47567dab1f9744c4ebe58a0",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "text": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 18:18:37 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 18:18:37 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1a2fb2bf9da6b9601b667e4d",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "text": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 18:07:23 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 18:07:23 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d50bd238a0af05cd162c0be1",
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "text": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 18:04:36 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 18:04:36 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "cfd9a3dd6e106b107eed7f37",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "text": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 18:01:45 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ebola cases soar to 14,000 in DR Congo",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 18:01:45 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4ae35ab878dd04ee0dc0b9ec",
+      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
+      "text": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 18:01:34 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Rare The Hobbit book found in charity shop sells for £5,200",
+          "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 18:01:34 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7ccfed19b660fca018239b1c",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "text": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 17:59:10 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Helicopter crash in Nepal kills all four on board",
+          "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 17:59:10 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "694b2beca342327ef609172c",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "text": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 17:54:48 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+          "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 17:54:48 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a6dba3b430e94e2fbf7cf1c6",
+      "title": "US northeast braces for another powerful winter storm",
+      "text": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 17:48:06 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "US northeast braces for another powerful winter storm",
+          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 17:48:06 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "540db449d8a63b815ef758ac",
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "text": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 17:00:00 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "65b8241cddf65da554fea172",
+      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+      "text": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 16:40:12 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 16:40:12 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "187e095281b5315d5fcd233f",
+      "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+      "text": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 16:36:01 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 16:36:01 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "3b6b750a24e98542ec766537",
+      "title": "Gaza’s displaced children share their wishes for 2027",
+      "text": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 16:31:03 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Gaza’s displaced children share their wishes for 2027",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 16:31:03 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e93c488c45f49b02b0e50bd7",
+      "title": "Russian attacks kill at least 13 across Ukraine",
+      "text": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 16:30:35 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russian attacks kill at least 13 across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 16:30:35 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d57ee52324591aeddc376221",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "text": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 16:09:39 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 16:09:39 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "df771def865b899ce48d8ee5",
+      "title": "Atkinson keeps England alive in gripping Test",
+      "text": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 15:54:26 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Atkinson keeps England alive in gripping Test",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 15:54:26 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "976860ddce8db81b04328ff6",
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+      "text": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+      "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 15:45:04 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+          "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 15:45:04 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "393d1392e4441ab81960db1b",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 15:37:15 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f598d13c002d21f1336a4794",
+      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+      "text": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 15:23:21 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 15:23:21 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "180e510c2fd2579c4aa80208",
+      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+      "text": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 15:23:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 15:23:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f9074119401bb48f0eaece46",
+      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "text": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 15:21:37 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 15:21:37 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "9013ff6ac0e5ec68ec339fa8",
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "text": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 15:14:10 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Man charged with murder of teen stabbed in Eltham",
+          "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 15:14:10 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e5798831dd55214d195e9b19",
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "text": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 15:06:02 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 15:06:02 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f4172c7dd7148ea83a61f764",
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "text": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 15:00:43 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 15:00:43 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "90750ec1cf52287cf1bcffd0",
+      "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+      "text": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 14:54:31 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 14:54:31 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "018ca38b18d55459209109b0",
+      "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+      "text": "A crowd crush has killed at least nine concertgoers in Cameroon.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 14:50:32 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 14:50:32 +0000"
         }
       ],
       "cross_checked": false,
@@ -118,25 +713,6 @@
       "conflict": false
     },
     {
-      "id": "100d83b27df883002f98a8b5",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 14:00:47 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 14:00:47 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "003845e95fe127b960c13069",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "text": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
@@ -150,25 +726,6 @@
           "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "published_at": "Sun, 27 Dec 2026 13:34:38 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f5a205ca8d5090b3665cbf2b",
-      "title": "Man in his 30s dies after Christmas Eve house fire",
-      "text": "Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 13:26:35 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Man in his 30s dies after Christmas Eve house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 13:26:35 GMT"
         }
       ],
       "cross_checked": false,
@@ -233,8 +790,8 @@
     },
     {
       "id": "5e2c4d28ec2d00d9ed212ec7",
-      "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
-      "text": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+      "title": "Manchester United 2-0 Nottingham Forest LIVE: Premier League",
+      "text": "Follow updates, reaction and interview coverage from our live text commentary stream; Rashford and Tielemans net goals.",
       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
       "published_at": "Sun, 27 Dec 2026 13:00:54 +0000",
@@ -242,28 +799,9 @@
       "sources": [
         {
           "source": "Al Jazeera",
-          "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+          "title": "Manchester United 2-0 Nottingham Forest LIVE: Premier League",
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
           "published_at": "Sun, 27 Dec 2026 13:00:54 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c6caf96f59b1a3418f4ad4ec",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 12:53:59 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 12:53:59 GMT"
         }
       ],
       "cross_checked": false,
@@ -327,158 +865,6 @@
       "conflict": false
     },
     {
-      "id": "0efdb24fa9bd7a6e439fd093",
-      "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-      "text": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:35:26 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:35:26 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "37c1112a59622ac5417cbee5",
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "text": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:34:26 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:34:26 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "77dc9ffea29618785cbe1cfb",
-      "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-      "text": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:29:28 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:29:28 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3fa79fb59bc1a10aa3e9878a",
-      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "text": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:24:35 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:24:35 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "301231868918768d0e46168b",
-      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "text": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:16:44 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:16:44 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c45a728226ec4d2d9dd6307b",
-      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "text": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:11:06 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-          "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:11:06 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "442c7c0fd5432307e7fb7685",
-      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "text": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 11:09:07 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-          "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 11:09:07 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "30a54d345d8e680eb52b6912",
-      "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-      "text": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 10:33:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 10:33:45 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "1fca66f4d68458734dea2829",
       "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
       "text": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
@@ -498,209 +884,19 @@
       "conflict": false
     },
     {
-      "id": "c58fa12dd8121b1b1a7f6e1a",
-      "title": "Cuba approves homegrown Alzheimer’s drug",
-      "text": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 10:14:17 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Cuba approves homegrown Alzheimer’s drug",
-          "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 10:14:17 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4ae35ab878dd04ee0dc0b9ec",
-      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-      "text": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+      "id": "bb28e622952efd44ad8f5ea0",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "text": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 09:59:54 GMT",
+      "published_at": "Sun, 27 Dec 2026 08:33:11 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-          "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 09:59:54 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "2053201b53f4e8feee773d26",
-      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-      "text": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 09:41:08 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-          "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 09:41:08 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "71a67b355a98c127cda945c7",
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "text": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 09:18:03 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 09:18:03 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "b920c6fc40ebc994e2aea10d",
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "text": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 09:15:20 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 09:15:20 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ede654e41b4b1cd52c1241a7",
-      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "text": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 09:00:30 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-          "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 09:00:30 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e42f86dd5550dcca16c88df4",
-      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-      "text": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 08:56:23 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 08:56:23 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7f6eff09ff4ffa3e3514a3eb",
-      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
-      "text": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 08:54:58 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 08:54:58 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "914ef37e2812981cfcf78536",
-      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "text": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 08:36:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 08:36:45 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "14c9525dcab7f66ed9e0df1d",
-      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-      "text": "UN migration agency says 5,000 people flee the town in a single day.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 08:23:42 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 08:23:42 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1a2405c304544cb4c6ea8d77",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "text": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 07:58:57 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 07:58:57 GMT"
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 08:33:11 GMT"
         }
       ],
       "cross_checked": false,
@@ -726,44 +922,6 @@
       "conflict": false
     },
     {
-      "id": "48581822a79d2ed0546a3211",
-      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "text": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 07:17:03 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 07:17:03 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a3b21f4669ce48ad8f4dd564",
-      "title": "Trump has not lost his power to shape US politics",
-      "text": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 07:04:44 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Trump has not lost his power to shape US politics",
-          "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 07:04:44 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "e4a54b128e68482ee96d2a91",
       "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
       "text": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
@@ -777,44 +935,6 @@
           "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
           "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
           "published_at": "Sun, 27 Dec 2026 06:23:46 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "79ccfdf04d420ea85d9d682a",
-      "title": "The basketball player who has a whole tribe watching him",
-      "text": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 06:16:51 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "The basketball player who has a whole tribe watching him",
-          "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 06:16:51 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "798f35d685fe7913a8bb6a74",
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "text": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 05:08:33 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "England faces more water restrictions this summer unless heavy rain falls",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 05:08:33 GMT"
         }
       ],
       "cross_checked": false,
@@ -840,25 +960,6 @@
       "conflict": false
     },
     {
-      "id": "0fd3096bec6b263f4bc67bcb",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "text": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 23:41:23 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-          "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 23:41:23 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "8201378f02f68fa476fad284",
       "title": "Korean food is having a global moment but is struggling at home",
       "text": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
@@ -872,25 +973,6 @@
           "title": "Korean food is having a global moment but is struggling at home",
           "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 26 Dec 2026 23:05:52 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "173c2179f3844891ccfb1b33",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "text": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 20:33:37 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Watch: Landslide captured on CCTV in Indonesia",
-          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 20:33:37 GMT"
         }
       ],
       "cross_checked": false,
@@ -929,25 +1011,6 @@
           "title": "Famous fans celebrate 50 years of Aardman's animation magic",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
           "published_at": "Mon, 21 Dec 2026 22:01:00 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c385b832f5162b6785330851",
-      "title": "Lottery winner 'believed I'd be a millionaire by 21'",
-      "text": "Shea Huddlestone, a painter and decorator, wins £1m on his second ever play on the National Lottery.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdeeyj8lrn8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Mon, 21 Dec 2026 15:07:19 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Lottery winner 'believed I'd be a millionaire by 21'",
-          "url": "https://www.bbc.co.uk/news/articles/cqdeeyj8lrn8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Mon, 21 Dec 2026 15:07:19 GMT"
         }
       ],
       "cross_checked": false,
