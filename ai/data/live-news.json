@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-27T23:51:40.640853+00:00",
-  "source_count": 57,
-  "story_count": 56,
+  "generated_at": "2026-12-28T06:28:42.312422+00:00",
+  "source_count": 55,
+  "story_count": 54,
   "documents": [
     {
-      "id": "70308d7e5b2805843c13ab9e",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "id": "2c011d56205a7b8f0c16f095",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 17:51:10 GMT",
+      "published_at": "Mon, 28 Dec 2026 03:10:33 GMT",
       "source_count": 2,
       "sources": [
         {
           "source": "BBC",
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 17:51:10 GMT"
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 03:10:33 GMT"
         },
         {
           "source": "Al Jazeera",
-          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 16:17:30 +0000"
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "published_at": "Sun, 27 Dec 2026 20:50:19 +0000"
         }
       ],
       "cross_checked": true,
@@ -200,25 +200,6 @@
       "conflict": false
     },
     {
-      "id": "6263e927d1d273a53b76326f",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "text": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 22:57:46 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 22:57:46 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "d85d886374a8fc32a0394d0c",
       "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
       "text": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
@@ -276,44 +257,6 @@
       "conflict": false
     },
     {
-      "id": "a6dba3b430e94e2fbf7cf1c6",
-      "title": "US northeast braces for another powerful winter storm",
-      "text": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 22:04:40 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "US northeast braces for another powerful winter storm",
-          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 22:04:40 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "393d1392e4441ab81960db1b",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 21:55:31 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 21:55:31 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "c2be5fe167461d8e9c25fcd9",
       "title": "Trump says he plans to ban US cash transfers to Somalia",
       "text": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
@@ -333,19 +276,19 @@
       "conflict": false
     },
     {
-      "id": "1a2fb2bf9da6b9601b667e4d",
-      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "text": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "id": "5d4a6a809cf79147266f3816",
+      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
+      "text": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
+      "url": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 21:32:06 GMT",
+      "published_at": "Sun, 27 Dec 2026 21:34:36 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 21:32:06 GMT"
+          "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
+          "url": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 21:34:36 GMT"
         }
       ],
       "cross_checked": false,
@@ -365,44 +308,6 @@
           "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
           "published_at": "Sun, 27 Dec 2026 21:11:37 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3f73da3aab01ebd2a4c3a2f8",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 21:08:48 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 21:08:48 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "92ddef62bfe9ce56f33c075c",
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
-      "text": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 20:50:19 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Serbia’s student-backed Saicic projected to win presidential election",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 20:50:19 +0000"
         }
       ],
       "cross_checked": false,
@@ -447,19 +352,19 @@
       "conflict": false
     },
     {
-      "id": "46fa97f7b6164861f7443b98",
-      "title": "Two police motorcyclists seriously injured in M40 crash",
-      "text": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "id": "9adbc589ca7d77682060150e",
+      "title": "Tigers ransack Bath to storm back to top of Prem",
+      "text": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 19:55:12 GMT",
+      "published_at": "Sun, 27 Dec 2026 20:27:08 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Two police motorcyclists seriously injured in M40 crash",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 19:55:12 GMT"
+          "title": "Tigers ransack Bath to storm back to top of Prem",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 20:27:08 GMT"
         }
       ],
       "cross_checked": false,
@@ -479,25 +384,6 @@
           "title": "Can Iraq’s PM bring armed factions under government control?",
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
           "published_at": "Sun, 27 Dec 2026 19:53:49 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "609d3070a173bb82e0cf19e3",
-      "title": "Tributes to men killed in Christmas Day house fire",
-      "text": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
-      "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 19:27:49 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Tributes to men killed in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 19:27:49 GMT"
         }
       ],
       "cross_checked": false,
@@ -542,25 +428,6 @@
       "conflict": false
     },
     {
-      "id": "100d83b27df883002f98a8b5",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 19:16:26 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 19:16:26 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "9fe92311189ab962d853b669",
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
       "text": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
@@ -574,44 +441,6 @@
           "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
           "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
           "published_at": "Sun, 27 Dec 2026 19:07:14 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8ee0fe737dcb8e09b5e963ed",
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "text": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 19:04:23 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 19:04:23 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "bd6ff1a6a6b87202269f3930",
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-      "text": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 18:46:51 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 18:46:51 +0000"
         }
       ],
       "cross_checked": false,
@@ -637,152 +466,19 @@
       "conflict": false
     },
     {
-      "id": "d50bd238a0af05cd162c0be1",
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "text": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 18:04:36 +0000",
+      "id": "c6caf96f59b1a3418f4ad4ec",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Sun, 27 Dec 2026 17:51:10 GMT",
       "source_count": 1,
       "sources": [
         {
-          "source": "Al Jazeera",
-          "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 18:04:36 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "cfd9a3dd6e106b107eed7f37",
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "text": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 18:01:45 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Ebola cases soar to 14,000 in DR Congo",
-          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 18:01:45 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7ccfed19b660fca018239b1c",
-      "title": "Helicopter crash in Nepal kills all four on board",
-      "text": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 17:59:10 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Helicopter crash in Nepal kills all four on board",
-          "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 17:59:10 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "694b2beca342327ef609172c",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "text": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 17:54:48 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-          "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 17:54:48 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "540db449d8a63b815ef758ac",
-      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-      "text": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 17:00:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "187e095281b5315d5fcd233f",
-      "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-      "text": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 16:36:01 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 16:36:01 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3b6b750a24e98542ec766537",
-      "title": "Gaza’s displaced children share their wishes for 2027",
-      "text": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 16:31:03 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Gaza’s displaced children share their wishes for 2027",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 16:31:03 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e93c488c45f49b02b0e50bd7",
-      "title": "Russian attacks kill at least 13 across Ukraine",
-      "text": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 16:30:35 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russian attacks kill at least 13 across Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 16:30:35 +0000"
+          "source": "BBC",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Sun, 27 Dec 2026 17:51:10 GMT"
         }
       ],
       "cross_checked": false,
@@ -808,198 +504,8 @@
       "conflict": false
     },
     {
-      "id": "f598d13c002d21f1336a4794",
-      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "text": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 15:23:21 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 15:23:21 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "180e510c2fd2579c4aa80208",
-      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "text": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 15:23:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 15:23:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f9074119401bb48f0eaece46",
-      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-      "text": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 15:21:37 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 15:21:37 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "9013ff6ac0e5ec68ec339fa8",
-      "title": "Man charged with murder of teen stabbed in Eltham",
-      "text": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 15:14:10 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Man charged with murder of teen stabbed in Eltham",
-          "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 15:14:10 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e5798831dd55214d195e9b19",
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "text": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Sun, 27 Dec 2026 15:06:02 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-          "published_at": "Sun, 27 Dec 2026 15:06:02 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "003845e95fe127b960c13069",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "text": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 13:34:38 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 13:34:38 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4a0095544ef7f4063eea4521",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "text": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 12:01:12 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 12:01:12 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "35cd16d1c24898405bf87a32",
-      "title": "Five WSL players we should all know about for 2027",
-      "text": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 08:35:14 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Five WSL players we should all know about for 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 08:35:14 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "bb28e622952efd44ad8f5ea0",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "text": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 08:33:11 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 08:33:11 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a78bdad06e8349ff8e7961e0",
-      "title": "Deluxe albums are keeping us hooked - for better or worse",
-      "text": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Sun, 27 Dec 2026 07:36:04 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Deluxe albums are keeping us hooked - for better or worse",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sun, 27 Dec 2026 07:36:04 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "81aa60c20544ecaeaf2ac387",
-      "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
+      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
       "text": "How much attention did you pay to what happened in the world between July and September?",
       "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -1008,7 +514,7 @@
       "sources": [
         {
           "source": "BBC",
-          "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
+          "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
           "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
           "published_at": "Sat, 26 Dec 2026 23:51:05 GMT"
         }
@@ -1017,38 +523,494 @@
       "conflict": false
     },
     {
-      "id": "8201378f02f68fa476fad284",
-      "title": "Korean food is having a global moment but is struggling at home",
-      "text": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "id": "a7c685ef2403d1f60ce73d27",
+      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+      "text": "A first look at what is dominating Monday's front page headlines.",
+      "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 23:05:52 GMT",
+      "published_at": "Mon, 28 Dec 2026 06:26:54 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Korean food is having a global moment but is struggling at home",
-          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 23:05:52 GMT"
+          "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+          "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 06:26:54 GMT"
         }
       ],
       "cross_checked": false,
       "conflict": false
     },
     {
-      "id": "8bc8ce0c86d982d02c88e587",
-      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-      "text": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+      "id": "968637a9213ea736933026e0",
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "text": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Sat, 26 Dec 2026 00:00:29 GMT",
+      "published_at": "Mon, 28 Dec 2026 05:25:21 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-          "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Sat, 26 Dec 2026 00:00:29 GMT"
+          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+          "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 05:25:21 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "5bb5849a4541e430e35aa593",
+      "title": "Red rebellion: Fans protest as United climb off bottom of table",
+      "text": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 05:19:36 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Red rebellion: Fans protest as United climb off bottom of table",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 05:19:36 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6263e927d1d273a53b76326f",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "text": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 04:52:41 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 04:52:41 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "38114b1476ad19dce4fefffa",
+      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+      "text": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 04:29:56 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+          "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 04:29:56 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "2fbb664a042edffeff718392",
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "text": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 03:55:21 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 03:55:21 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a5fb34585be1ac3282b0ed0b",
+      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+      "text": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+      "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 03:49:15 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 03:49:15 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "89029e4c447fbe4001b2afb8",
+      "title": "Japan executes two death-row inmates",
+      "text": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 03:41:31 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Japan executes two death-row inmates",
+          "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 03:41:31 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c324f4808337d4d9c29178a6",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "text": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 03:37:58 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a9fca5aaf34e3a5d5fa8c0a3",
+      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "text": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 03:36:30 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 03:36:30 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "cace7e7f95bcc40aae1cb630",
+      "title": "Colder air to return to UK this week with chances for snow",
+      "text": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
+      "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 03:12:53 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Colder air to return to UK this week with chances for snow",
+          "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 03:12:53 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8eb2d53d40299870dbdd5ded",
+      "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+      "text": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 02:36:18 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 02:36:18 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d6be19fc7767ea52795c57d3",
+      "title": "Three explosions in Beirut’s southern suburbs",
+      "text": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 02:16:37 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Three explosions in Beirut’s southern suburbs",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 02:16:37 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "144a966e089e385b91a5676a",
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "text": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 02:04:35 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 02:04:35 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d4f609b90aee280568c01084",
+      "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+      "text": "Authorities say the ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 02:00:39 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 02:00:39 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e8bcb3118ee5de283103c2f7",
+      "title": "Three blasts rock Lebanon’s Beirut suburbs",
+      "text": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 01:52:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Three blasts rock Lebanon’s Beirut suburbs",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 01:52:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "916616e6f66d5c4bd9c7f719",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "text": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 01:29:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Third Christmas stampede in Nigeria kills 12",
+          "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 01:29:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "95e5a8ce6988ea7e92b0be2e",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "text": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 01:13:42 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 01:13:42 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "deaf69c60e0974f342467a15",
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+      "text": "How much attention did you pay to what happened in the world over the last three months of 2026.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 01:01:56 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 01:01:56 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ce4cad6fe973a01bd6cbb229",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "text": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 00:52:59 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+          "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 00:52:59 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "685e3d160f100d5427f2eb81",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "text": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Mon, 28 Dec 2026 00:45:30 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "You don't need a receipt - your rights to return Christmas presents",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "published_at": "Mon, 28 Dec 2026 00:45:30 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "3b220596b38c86e2158281e4",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "text": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 00:37:14 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Serbia’s Saicic set to win presidential vote",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 00:37:14 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "fb072d36867bbc02333f4cda",
+      "title": "After France, who will shape the Sahel?",
+      "text": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 00:33:07 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "After France, who will shape the Sahel?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 00:33:07 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e03591c409f72edf9a9c9ead",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "text": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 00:17:14 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 00:17:14 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "20b4a8a4dd788b49f3ee3556",
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "text": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 00:09:28 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 00:09:28 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "126c3f0d71d186e1c7c5a0b3",
+      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "text": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Mon, 28 Dec 2026 00:00:00 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "published_at": "Mon, 28 Dec 2026 00:00:00 +0000"
         }
       ],
       "cross_checked": false,
