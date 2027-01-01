@@ -1,33 +1,8 @@
 {
-  "generated_at": "2026-12-31T18:44:02.172650+00:00",
-  "source_count": 67,
+  "generated_at": "2027-01-01T00:33:17.521564+00:00",
+  "source_count": 65,
   "story_count": 60,
   "documents": [
-    {
-      "id": "f85d485e69fe96d26fa118a2",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 17:53:40 GMT",
-      "source_count": 2,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 17:53:40 GMT"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Dozens killed after avalanche buries village in Kashmir",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 13:28:38 +0000"
-        }
-      ],
-      "cross_checked": true,
-      "conflict": false
-    },
     {
       "id": "0bbcbd3fc111187462d5fdee",
       "title": "How does the UK honours system work?",
@@ -181,19 +156,475 @@
       "conflict": false
     },
     {
-      "id": "1144d6a05aed9b2d1f523147",
-      "title": "Teen dies and eight in hospital after Dudley car and bus crash",
-      "text": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+      "id": "15372f75db46864ebf1dbe3d",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 18:24:35 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:49:15 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Teen dies and eight in hospital after Dudley car and bus crash",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 18:24:35 GMT"
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 23:49:15 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "99f3a7bbe714147fa843a6fe",
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "text": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 23:47:25 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+          "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 23:47:25 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6169d6a7cec3f89c1e1aeb59",
+      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "text": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 23:45:46 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+          "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 23:45:46 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1216749059d1be3efa8f6d5d",
+      "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+      "text": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 23:12:11 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 23:12:11 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d97a23f2bc6ece04a9da7c11",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "text": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 22:27:48 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 22:27:48 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "40bcf53f5297efb4557d3f25",
+      "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+      "text": "Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 22:07:12 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 22:07:12 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "09cd5a3f829a0eda92c98c40",
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "text": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 22:01:34 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+          "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 22:01:34 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ba7cf52c5a7ee8e1fa28fdc8",
+      "title": "Child killer Mary Bell has died",
+      "text": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+      "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 21:54:34 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Child killer Mary Bell has died",
+          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 21:54:34 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e683747af9ea2d330d027a24",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "text": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 21:46:27 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 21:46:27 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "64414786a26a42fff15afcc0",
+      "title": "Murder arrest as Battersea stab victim named",
+      "text": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 21:08:31 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Murder arrest as Battersea stab victim named",
+          "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 21:08:31 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1785000c7b4fa89602dfa4f1",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "text": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 20:56:00 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Lula excludes former environment minister from new cabinet",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 20:56:00 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "74c91a97599105c93d539c57",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "text": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 20:46:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 20:46:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "fdbd6a6fc17026a56654ec04",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "text": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 20:34:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+          "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 20:34:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7c6c90fe68789625ea71411b",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "text": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 20:28:53 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Gurez avalanche in Kashmir region reported days after it struck",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 20:28:53 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "4ac98e53006750fd798b24b3",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "text": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 20:15:31 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 20:15:31 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "9227cc76ef088fcf020bc858",
+      "title": "Cities across the world are welcoming 2027",
+      "text": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 20:14:31 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Cities across the world are welcoming 2027",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 20:14:31 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "381644c4819dbadb654cd133",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "text": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 20:03:49 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 20:03:49 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "2e4593119e3d14d5a2f4caf8",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "text": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 19:53:38 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 19:53:38 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "fe52c80d4807b318547f418a",
+      "title": "Black football pioneer Stacey dies aged 82",
+      "text": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 19:48:17 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Black football pioneer Stacey dies aged 82",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 19:48:17 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c50d92bbfc8a2b783c68df59",
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "text": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 19:42:42 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 19:42:42 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f54813cacea087f89b7cda27",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "text": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 19:25:01 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+          "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 19:25:01 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1a68627446759de73766d169",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "text": "Tensions between Khartoum and Addis Ababa are surging.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 19:24:50 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 19:24:50 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6fb15eba28bb53a0c03f6bc0",
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "text": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 19:18:22 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 19:18:22 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d1a5167d4d5913d6037b87cc",
+      "title": "The men's footballers who could be on the move in January",
+      "text": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 19:07:30 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "The men's footballers who could be on the move in January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 19:07:30 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "696977b3b105ab56eac55989",
+      "title": "FCC approves second US data centre project in space",
+      "text": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 31 Dec 2026 19:05:20 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "FCC approves second US data centre project in space",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 19:05:20 +0000"
         }
       ],
       "cross_checked": false,
@@ -295,6 +726,44 @@
       "conflict": false
     },
     {
+      "id": "ada96f44d1c571ea7cf8e3ca",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 17:53:40 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 17:53:40 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "341cd2756d5e523bc20536b9",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "text": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 17:51:20 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 17:51:20 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
       "id": "11e47b53d3cb96ba70a06737",
       "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "text": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
@@ -333,19 +802,19 @@
       "conflict": false
     },
     {
-      "id": "2223ae801a28d5081027f735",
-      "title": "Everton aiming to have new owners by summer 2027",
-      "text": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "id": "997ed1cff63cd0efbab7f7f1",
+      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+      "text": "How much attention did you pay to what happened in the world over the past seven days?",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 17:01:59 GMT",
+      "published_at": "Thu, 31 Dec 2026 17:03:13 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Everton aiming to have new owners by summer 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 17:01:59 GMT"
+          "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 17:03:13 GMT"
         }
       ],
       "cross_checked": false,
@@ -447,7 +916,7 @@
       "conflict": false
     },
     {
-      "id": "5c449ffa24ec9c62a58c34c6",
+      "id": "c04be674e72e585b8d9efbd2",
       "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
       "text": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
@@ -457,66 +926,15 @@
       "sources": [
         {
           "source": "Al Jazeera",
+          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "published_at": "Thu, 31 Dec 2026 21:17:56 +0000"
+        },
+        {
+          "source": "Al Jazeera",
           "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
           "published_at": "Thu, 31 Dec 2026 16:12:15 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6dbeace4fd83ddef6b42a7f7",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "text": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 16:05:31 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 16:05:31 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8d27ab363d58d524faba6862",
-      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "text": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 16:03:24 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 16:03:24 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "69bd13006637181e59b639d8",
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "text": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 15:49:08 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-          "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 15:49:08 +0000"
         }
       ],
       "cross_checked": false,
@@ -542,38 +960,19 @@
       "conflict": false
     },
     {
-      "id": "31392fcb92bfbedd3a9079be",
-      "title": "Palestinian-American detained by Israel on hunger strike, says family",
-      "text": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 15:44:30 +0000",
+      "id": "4bc3c4348d3c4d24bfb1511a",
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "text": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Thu, 31 Dec 2026 15:32:45 GMT",
       "source_count": 1,
       "sources": [
         {
-          "source": "Al Jazeera",
-          "title": "Palestinian-American detained by Israel on hunger strike, says family",
-          "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 15:44:30 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f662daa5b363740aec70de71",
-      "title": "US unemployment claims rise slightly as states recover from system breaches",
-      "text": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 15:36:57 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "US unemployment claims rise slightly as states recover from system breaches",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 15:36:57 +0000"
+          "source": "BBC",
+          "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 15:32:45 GMT"
         }
       ],
       "cross_checked": false,
@@ -599,177 +998,6 @@
       "conflict": false
     },
     {
-      "id": "7f1e08b8c22d0446431b50c4",
-      "title": "Google Maps waterfall joke got 'a bit out of hand'",
-      "text": "Google is investigating reviews and photos of the so-called waterfall in Levenshulme.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 15:08:20 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Google Maps waterfall joke got 'a bit out of hand'",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 15:08:20 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4ac98e53006750fd798b24b3",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "text": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 14:55:56 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 14:55:56 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6410777621f0fc5d530c1ae1",
-      "title": "Farke signs new Leeds deal until 2029",
-      "text": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 13:59:50 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Farke signs new Leeds deal until 2029",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 13:59:50 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a94055e3d1374f66d27135c9",
-      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "text": "Revelations include that Epstein exploited sex offender registry loopholes.",
-      "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 13:55:28 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-          "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 13:55:28 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "593601da6b888a05a1628294",
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "text": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 13:48:53 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 13:48:53 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "9e693b87e464bd9f118ff686",
-      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "text": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 13:42:20 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-          "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 13:42:20 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8d89cdfc34ed3bb5326d0c4c",
-      "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-      "text": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 13:28:29 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 13:28:29 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7248b99864a42eed8db492a7",
-      "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-      "text": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 13:19:06 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-          "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 13:19:06 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "2a473040eea4760ddcad4969",
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "text": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 12:59:41 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-          "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 12:59:41 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "fea5adb0b3b4c43b9d54845c",
       "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
       "text": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
@@ -783,196 +1011,6 @@
           "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
           "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 31 Dec 2026 12:34:04 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "8dd6e856996f492c7734fb3b",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "text": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 12:33:17 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 12:33:17 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d70e6dbf8aa7fa1acc1f3507",
-      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-      "text": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
-      "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 12:29:02 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 12:29:02 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1e212725d12d1570d2f81aca",
-      "title": "Crowd cheers as off-duty officer detains suspect",
-      "text": "Police say the teenager was being chased by a beat officer on a bicycle.",
-      "url": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 12:18:39 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Crowd cheers as off-duty officer detains suspect",
-          "url": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 12:18:39 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "78acc065a17e0a19fb60a036",
-      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-      "text": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 12:12:55 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 12:12:55 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "64bc0b9caeaa693fbd31f3d8",
-      "title": "Who makes our pundits' Lions women XV?",
-      "text": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 11:55:47 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Who makes our pundits' Lions women XV?",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 11:55:47 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "965750817d7ec82d08681f9c",
-      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
-      "text": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 11:53:09 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 11:53:09 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "01f93133698bf4948d7f8978",
-      "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
-      "text": "'Hostile activity' ruled out after HMS Glasgow warship flooded",
-      "url": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 11:49:13 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
-          "url": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 11:49:13 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "16cdc03ae5694c31a8c40bbb",
-      "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-      "text": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
-      "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 11:31:33 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 11:31:33 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "01e127ea3958ed99ce0bcfb4",
-      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-      "text": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 11:29:04 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-          "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 11:29:04 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "26086b128fc0d05d4ffad4b3",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "text": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 11:08:35 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 11:08:35 GMT"
         }
       ],
       "cross_checked": false,
@@ -1017,44 +1055,6 @@
       "conflict": false
     },
     {
-      "id": "f41592f691d3989ec705b929",
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "text": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 10:02:13 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Maguire penalty award at Arsenal was incorrect - panel",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 10:02:13 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "b2b321e149bd31de83c3c514",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "text": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 09:21:59 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Household energy bills forecast to fall in spring - but by just 1%",
-          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 09:21:59 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "d2551fea9bf1e5f06cde5f0b",
       "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
       "text": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
@@ -1068,44 +1068,6 @@
           "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
           "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 31 Dec 2026 09:00:18 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "3461cff3f5e5c4508760ddfd",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 08:35:33 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 08:35:33 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d67f178c42aef0d961f6fedc",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "text": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 07:20:23 GMT"
         }
       ],
       "cross_checked": false,
@@ -1131,19 +1093,57 @@
       "conflict": false
     },
     {
-      "id": "e6686f7b1441c38dc59801d8",
-      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-      "text": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
-      "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+      "id": "bd7bd785ac6b0f7409430854",
+      "title": "Jason Manford hosts a spectacular celebration of musical theatre",
+      "text": "It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hk0?at_mid=NH2PTpcoBh&at_campaign=Biggest_Night_of_Musicals_by_the_National_Lottery&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001kjm5&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Biggest_Night_of_Musicals_by_the_National_Lottery&at_bbc_team=BBC",
       "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 06:03:37 GMT",
+      "published_at": "Fri, 27 Nov 2026 06:00:00 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-          "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 06:03:37 GMT"
+          "title": "Jason Manford hosts a spectacular celebration of musical theatre",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0033hk0?at_mid=NH2PTpcoBh&at_campaign=Biggest_Night_of_Musicals_by_the_National_Lottery&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001kjm5&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Biggest_Night_of_Musicals_by_the_National_Lottery&at_bbc_team=BBC",
+          "published_at": "Fri, 27 Nov 2026 06:00:00 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c916804317f8703137e304b5",
+      "title": "Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel",
+      "text": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
+      "source": "BBC",
+      "published_at": "Fri, 11 Dec 2026 23:18:20 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
+          "published_at": "Fri, 11 Dec 2026 23:18:20 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7c8b238591528d958cd84954",
+      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+      "text": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 00:23:20 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 00:23:20 GMT"
         }
       ],
       "cross_checked": false,
