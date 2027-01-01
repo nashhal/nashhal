@@ -1,65 +1,8 @@
 {
-  "generated_at": "2027-01-01T00:33:17.521564+00:00",
-  "source_count": 65,
+  "generated_at": "2027-01-01T08:16:50.038360+00:00",
+  "source_count": 63,
   "story_count": 60,
   "documents": [
-    {
-      "id": "0bbcbd3fc111187462d5fdee",
-      "title": "How does the UK honours system work?",
-      "text": "How the New Year, King's Birthday, and other UK honours are decided and awarded.",
-      "url": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Wed, 30 Dec 2026 22:33:01 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "How does the UK honours system work?",
-          "url": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Wed, 30 Dec 2026 22:33:01 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "29be59d647d9f250daf49e02",
-      "title": "'I started a petition as a worried mum' - honours for social media campaigners",
-      "text": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Wed, 30 Dec 2026 22:32:39 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "'I started a petition as a worried mum' - honours for social media campaigners",
-          "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Wed, 30 Dec 2026 22:32:39 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "20d20b90950f7c8df216d800",
-      "title": "Tabby Stoecker and Matt Weston among the sport recipients",
-      "text": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-      "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Wed, 30 Dec 2026 22:31:28 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Tabby Stoecker and Matt Weston among the sport recipients",
-          "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Wed, 30 Dec 2026 22:31:28 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
     {
       "id": "740e62914201e71497ec36fa",
       "title": "The hidden psychology behind The Traitors' twists and betrayals",
@@ -156,114 +99,19 @@
       "conflict": false
     },
     {
-      "id": "15372f75db46864ebf1dbe3d",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "id": "5904d235ca64ab83a5235fad",
+      "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
+      "text": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 23:49:15 GMT",
+      "published_at": "Thu, 31 Dec 2026 23:01:49 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 23:49:15 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "99f3a7bbe714147fa843a6fe",
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "text": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 23:47:25 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-          "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 23:47:25 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6169d6a7cec3f89c1e1aeb59",
-      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-      "text": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 23:45:46 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-          "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 23:45:46 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1216749059d1be3efa8f6d5d",
-      "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
-      "text": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 23:12:11 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 23:12:11 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "d97a23f2bc6ece04a9da7c11",
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "text": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 22:27:48 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 22:27:48 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "40bcf53f5297efb4557d3f25",
-      "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
-      "text": "Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 22:07:12 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 22:07:12 GMT"
+          "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
+          "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 23:01:49 GMT"
         }
       ],
       "cross_checked": false,
@@ -272,7 +120,7 @@
     {
       "id": "09cd5a3f829a0eda92c98c40",
       "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-      "text": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "text": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published_at": "Thu, 31 Dec 2026 22:01:34 GMT",
@@ -308,114 +156,19 @@
       "conflict": false
     },
     {
-      "id": "e683747af9ea2d330d027a24",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "text": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "id": "a7300c891dedfe89bbdce795",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "text": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 21:46:27 GMT",
+      "published_at": "Thu, 31 Dec 2026 20:39:11 GMT",
       "source_count": 1,
       "sources": [
         {
           "source": "BBC",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 21:46:27 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "64414786a26a42fff15afcc0",
-      "title": "Murder arrest as Battersea stab victim named",
-      "text": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 21:08:31 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Murder arrest as Battersea stab victim named",
-          "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 21:08:31 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1785000c7b4fa89602dfa4f1",
-      "title": "Lula excludes former environment minister from new cabinet",
-      "text": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 20:56:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Lula excludes former environment minister from new cabinet",
-          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 20:56:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "74c91a97599105c93d539c57",
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "text": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 20:46:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 20:46:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "fdbd6a6fc17026a56654ec04",
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "text": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 20:34:16 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-          "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 20:34:16 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7c6c90fe68789625ea71411b",
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "text": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 20:28:53 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Gurez avalanche in Kashmir region reported days after it struck",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 20:28:53 +0000"
+          "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Thu, 31 Dec 2026 20:39:11 GMT"
         }
       ],
       "cross_checked": false,
@@ -441,25 +194,6 @@
       "conflict": false
     },
     {
-      "id": "9227cc76ef088fcf020bc858",
-      "title": "Cities across the world are welcoming 2027",
-      "text": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 20:14:31 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Cities across the world are welcoming 2027",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 20:14:31 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "381644c4819dbadb654cd133",
       "title": "Everton to open talks with Espanyol striker Fernandez",
       "text": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
@@ -473,25 +207,6 @@
           "title": "Everton to open talks with Espanyol striker Fernandez",
           "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 31 Dec 2026 20:03:49 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "2e4593119e3d14d5a2f4caf8",
-      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "text": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 19:53:38 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 19:53:38 +0000"
         }
       ],
       "cross_checked": false,
@@ -517,82 +232,6 @@
       "conflict": false
     },
     {
-      "id": "c50d92bbfc8a2b783c68df59",
-      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-      "text": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 19:42:42 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 19:42:42 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "f54813cacea087f89b7cda27",
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "text": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 19:25:01 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-          "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 19:25:01 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "1a68627446759de73766d169",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "text": "Tensions between Khartoum and Addis Ababa are surging.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Could the war in Sudan spread beyond its borders?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 19:24:50 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "6fb15eba28bb53a0c03f6bc0",
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "text": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 19:18:22 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 19:18:22 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "d1a5167d4d5913d6037b87cc",
       "title": "The men's footballers who could be on the move in January",
       "text": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
@@ -606,196 +245,6 @@
           "title": "The men's footballers who could be on the move in January",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 31 Dec 2026 19:07:30 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "696977b3b105ab56eac55989",
-      "title": "FCC approves second US data centre project in space",
-      "text": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 19:05:20 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "FCC approves second US data centre project in space",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 19:05:20 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "e2807964ea08000f69da4c10",
-      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "text": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 18:20:35 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 18:20:35 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "5623c5860800c39acb6ebcd4",
-      "title": "Cuba deploys military vehicle in Havana after US strike",
-      "text": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 18:16:35 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Cuba deploys military vehicle in Havana after US strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 18:16:35 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "7b518abcc0eb239302a70e63",
-      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-      "text": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 18:13:52 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-          "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 18:13:52 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "408d520b03518a4270f31e1a",
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "text": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 18:12:13 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 18:12:13 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "80051bdf3e61ecbf22bd9f0a",
-      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "text": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 18:01:29 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 18:01:29 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ada96f44d1c571ea7cf8e3ca",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 17:53:40 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 17:53:40 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "341cd2756d5e523bc20536b9",
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "text": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 17:51:20 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "'This is no way to live': Cubans call for change after US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 17:51:20 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "11e47b53d3cb96ba70a06737",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "text": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 17:09:13 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 17:09:13 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "67de468ce0cddc2364e26e77",
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "text": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 17:06:28 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "2026 in review: Wars, elections and the year’s biggest stories",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 17:06:28 +0000"
         }
       ],
       "cross_checked": false,
@@ -821,82 +270,6 @@
       "conflict": false
     },
     {
-      "id": "1ae661057f446207e6672758",
-      "title": "What’s next for the global economy in 2027?",
-      "text": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 17:00:00 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "What’s next for the global economy in 2027?",
-          "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 17:00:00 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "4440bd4f2988a4c66ae6feaa",
-      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-      "text": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 16:58:52 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-          "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 16:58:52 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "9f76e976b846c688a9956eb2",
-      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-      "text": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 16:33:09 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-          "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 16:33:09 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "60afe9b4a72e4cdf0dae00ff",
-      "title": "Wildcats breed in England for first time in a century",
-      "text": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 16:30:59 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Wildcats breed in England for first time in a century",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 16:30:59 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "fedd4327cfcba0e04614c8cb",
       "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
       "text": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
@@ -910,50 +283,6 @@
           "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 31 Dec 2026 16:28:02 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "c04be674e72e585b8d9efbd2",
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "text": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "Thu, 31 Dec 2026 16:12:15 +0000",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 21:17:56 +0000"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-          "published_at": "Thu, 31 Dec 2026 16:12:15 +0000"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "130dd7893b6878985485de3c",
-      "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-      "text": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 15:45:42 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-          "url": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 15:45:42 GMT"
         }
       ],
       "cross_checked": false,
@@ -979,82 +308,6 @@
       "conflict": false
     },
     {
-      "id": "6cc16fc44870869276cbf50b",
-      "title": "Why has the US banned Chinese cars?",
-      "text": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 15:16:36 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Why has the US banned Chinese cars?",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 15:16:36 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "fea5adb0b3b4c43b9d54845c",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "text": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 12:34:04 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 12:34:04 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "ca6b43fe7ce45334507107b7",
-      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "text": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 11:04:17 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 11:04:17 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "a3023d75828d083c9e798ff1",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "text": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 10:11:44 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 10:11:44 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
       "id": "d2551fea9bf1e5f06cde5f0b",
       "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
       "text": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
@@ -1068,25 +321,6 @@
           "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
           "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
           "published_at": "Thu, 31 Dec 2026 09:00:18 GMT"
-        }
-      ],
-      "cross_checked": false,
-      "conflict": false
-    },
-    {
-      "id": "91861a93d36700b0ea7aab8f",
-      "title": "Tribe could have lost some sight in right eye without Christmas operation",
-      "text": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published_at": "Thu, 31 Dec 2026 06:23:35 GMT",
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "BBC",
-          "title": "Tribe could have lost some sight in right eye without Christmas operation",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "Thu, 31 Dec 2026 06:23:35 GMT"
         }
       ],
       "cross_checked": false,
@@ -1131,6 +365,709 @@
       "conflict": false
     },
     {
+      "id": "174385392d9621a8f14d0060",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "text": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 07:50:49 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 07:50:49 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e683747af9ea2d330d027a24",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "text": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 07:43:07 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 07:43:07 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "9cae5b7a735d55b88af4503d",
+      "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "text": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 07:19:03 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 07:19:03 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d53741e66b67f8e39ec72a6c",
+      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "text": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 07:10:41 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+          "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 07:10:41 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e1f036ecd4766e88e9e68ef7",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "text": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 07:10:27 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 07:10:27 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "a5c518b957b52d12d48f6383",
+      "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "text": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 07:08:24 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 07:08:24 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f077743f16f688790cc2bd94",
+      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "text": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 07:06:38 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+          "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 07:06:38 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "40bcf53f5297efb4557d3f25",
+      "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+      "text": "Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 07:05:31 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 07:05:31 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "e296fd28e15a8cf4d2a787b2",
+      "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+      "text": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 07:04:16 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+          "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 07:04:16 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1216749059d1be3efa8f6d5d",
+      "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+      "text": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 07:01:52 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 07:01:52 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "fea5adb0b3b4c43b9d54845c",
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "text": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 06:56:01 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 06:56:01 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "96c35a162be7d58396f57eea",
+      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+      "text": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 06:48:22 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 06:48:22 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "17f6b6e08b733e259e43cb1e",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "text": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 06:39:10 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Two arrested after man dies in Slough triple stabbing",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 06:39:10 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "759557194f5026d313be8547",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "text": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 06:13:43 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 06:13:43 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "73018194059be73bacdce548",
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "text": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 06:02:08 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 06:02:08 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "44b114f4abd2ece87f5ed2c9",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "text": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 06:01:15 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Putin hails war effort as Russians wish for peace",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 06:01:15 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ae1a6cfff3f8933a1b1d0f19",
+      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+      "text": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
+      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 05:59:38 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+          "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 05:59:38 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "6e06acb77405c09f61d076f2",
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "text": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 05:54:42 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 05:54:42 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "3309ef1ffe41a790649bf200",
+      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "text": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 05:17:12 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 05:17:12 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "d1069a4ee6ff1f55bd4cd5f1",
+      "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+      "text": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 05:00:35 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 05:00:35 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "35830ab4ed39c835009ba2ab",
+      "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+      "text": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 04:47:57 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 04:47:57 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "15372f75db46864ebf1dbe3d",
+      "title": "US raises tariffs on Canadian vehicles in trade war escalation",
+      "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 04:10:27 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "US raises tariffs on Canadian vehicles in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 04:10:27 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "8b578f75cf3c4ecdcace55bf",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "text": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 02:52:11 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 02:52:11 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "b19d56cbc55823b4a04b1df5",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "text": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 02:47:11 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 02:47:11 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "171bf564a935b9ff52dbf08a",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "text": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 02:45:44 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Gaza families live in dire conditions as world ushers in New Year",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 02:45:44 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f947cb4054a2aec1f2037de8",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "text": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 02:18:25 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 02:18:25 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c62fbc4db6b463c4d186a072",
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "text": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 02:07:11 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 02:07:11 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c4cfa5c220b46463f7cec0fc",
+      "title": "'They only want change' - One Cuban's hope for the future of the island",
+      "text": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+      "url": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 02:05:31 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "'They only want change' - One Cuban's hope for the future of the island",
+          "url": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 02:05:31 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "1e18339f3ed2eae2b1ecc031",
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
+      "text": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 01:43:13 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Why your hangover might feel especially bad - and food swaps to try today",
+          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 01:43:13 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c54d7acafd4e3fe43463f07a",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "text": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 01:41:26 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump announces 15 percent tariff on copper imports to US",
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 01:41:26 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "80e2a13ab4b5d9afe076c9aa",
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "text": "Here is what you need to know about the payment that millions will receive from January.",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 01:36:19 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Will I get the £100 energy payment and when will I receive it?",
+          "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 01:36:19 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "ea4a6f618532f78942b9066f",
+      "title": "Four things to consider as energy prices soar",
+      "text": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 01:34:37 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Four things to consider as energy prices soar",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 01:34:37 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "842ff9aa4fb603b6e30c1444",
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "text": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 01:34:18 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Nigeria recalls UN ambassador over Cuba remarks",
+          "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 01:34:18 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "f5c3bd0675389c9ed80571ff",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "text": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 01:08:55 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 01:08:55 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "2d19e942093a1908ec1bdb96",
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "text": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 01:05:39 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "European leaders address war, economic challenges in New Year messages",
+          "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 01:05:39 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "9fd483965572d118f274fb64",
+      "title": "Betting on the Cuba strike: What we know",
+      "text": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 00:58:06 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Betting on the Cuba strike: What we know",
+          "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 00:58:06 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "7fed634079d337468837ce15",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "text": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 00:32:37 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Kenya aid cuts deepen refugee hunger",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 00:32:37 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
       "id": "7c8b238591528d958cd84954",
       "title": "Stop young people being 'left behind', archbishop to say in new year speech",
       "text": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
@@ -1144,6 +1081,63 @@
           "title": "Stop young people being 'left behind', archbishop to say in new year speech",
           "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
           "published_at": "Fri, 01 Jan 2027 00:23:20 GMT"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "3979216f31c438d1ee2c4a87",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "text": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 00:17:15 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 00:17:15 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "89d0d71b1d145a2ae25c2c1e",
+      "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+      "text": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 01 Jan 2027 00:16:17 +0000",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+          "published_at": "Fri, 01 Jan 2027 00:16:17 +0000"
+        }
+      ],
+      "cross_checked": false,
+      "conflict": false
+    },
+    {
+      "id": "c7355635153ae2e0260b2667",
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "text": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published_at": "Fri, 01 Jan 2027 00:15:13 GMT",
+      "source_count": 1,
+      "sources": [
+        {
+          "source": "BBC",
+          "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 01 Jan 2027 00:15:13 GMT"
         }
       ],
       "cross_checked": false,
